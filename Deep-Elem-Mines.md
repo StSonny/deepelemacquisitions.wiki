@@ -1,12 +1,28 @@
 [Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
+### DMFI Encounters
+de_encounters
+
+### Fugue Plane
+de_fugueplane
+
+### NoAccess
+de_noaccess
 
 # [Deep Elem](Deep-Elem)
-## [Stables](Stables) p00p00p00
-• Deep Elem Acquisitions
+## [Stables](Stables)
+p00p00p00
 
-• Rural
+• Deep Elem Acquisitions
+p00p00p00a
+
+• Deep Elem Oubiette
+p00p00p00b
 
 ### [Castle Ward](Castle-Ward)
+• Castle
+
+• City
+
 • City
 
 ### [City of the Dead](City-of-the-Dead)
