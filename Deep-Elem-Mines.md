@@ -1,27 +1,57 @@
 # [Deep Elem](Deep-Elem)
-## [Castle Ward](Castle-Ward)
-## [City of the Dead](City-of-the-Dead)
-## [Colosseum](Colosseum)
-## [Dock Ward](Dock-Ward)
-## [Sea Ward](Sea-Ward) p02p03p00
-## [Trade Ward](Trade-Ward)
-## [Underground](Underground)
+### [Castle Ward](Castle-Ward)
+• City
+
+### [City of the Dead](City-of-the-Dead)
+• City
+
+### [Colosseum](Colosseum)
+• City
+
+### [Dock Ward](Dock-Ward)
+• City
+
+### [Sea Ward](Sea-Ward) p02p03p00
+• City
+
+### [Trade Ward](Trade-Ward)
+• City
+
+### [Underground](Underground)
+• City
 
 # [Big Creek](Big-Creek)
-## [Big Creek Mine](Big-Creek-Mine)
+• Rural
+
+### [Big Creek Mine](Big-Creek-Mine)
+• Underground
 
 # [Breakwater](Breakwater)
-## [Breakwater Mine](Breakwater-Mine)
-## [Breakwater Swamp](Breakwater-Swamp)
+• Rural
+
+### [Breakwater Mine](Breakwater-Mine)
+• Underground
+
+### [Breakwater Swamp](Breakwater-Swamp)
+• Swamp
 
 # [Cedar Grove](Cedar-Grove)
-## [Cedar Grove Mine](Cedar-Grove-Mine)
+• Rural
+
+### [Cedar Grove Mine](Cedar-Grove-Mine)
+• Underground
 
 # [Red Bone](Red-Bone)
-## [Red Bone Mine](Red-Bone-Mine)
+• Rural
+
+### [Red Bone Mine](Red-Bone-Mine)
+• Underground
 
 # [Shady Grove](Shady-Grove)
+• Rural
+
 ### [Shady Grove Mine](Shady-Grove-Mine)
+• Underground
 
 ## [Stables](Stables) de_start
 • Deep Elem Acquisitions
