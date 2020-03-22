@@ -1,6 +1,11 @@
 [Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
 
 # [Deep Elem](Deep-Elem)
+## [Stables](Stables) p00p00p00
+• Deep Elem Acquisitions
+
+• Rural
+
 ### [Castle Ward](Castle-Ward)
 • City
 
@@ -54,9 +59,3 @@
 
 ### [Shady Grove Mine](Shady-Grove-Mine)
 • Underground
-
-## [Stables](Stables) de_start
-• Deep Elem Acquisitions
-
-• Rural
-
