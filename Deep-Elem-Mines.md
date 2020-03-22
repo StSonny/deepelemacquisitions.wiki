@@ -11,7 +11,7 @@ de_noaccess
 # [Deep Elem](Deep-Elem)
 
 ## [Stables](Stables)
-{|
+
 | p00p00p00
 | Stables
 |-
@@ -20,7 +20,6 @@ de_noaccess
 |-
 | p00p00p00b
 | Deep Elem Oubliette
-|}
 
 ### [Castle Ward](Castle-Ward)
 • Castle
