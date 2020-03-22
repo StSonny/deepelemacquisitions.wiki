@@ -11,15 +11,11 @@ de_noaccess
 # [Deep Elem](Deep-Elem)
 
 ## [Stables](Stables)
-
-| p00p00p00
-| Stables
-|-
-| p00p00p00a
-| Deep Elem Acquisitions
-|-
-| p00p00p00b
-| Deep Elem Oubliette
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p00p00p00  | Stables                 |
+| p00p00p00a | Deep Elem Acquisitions  |
+| p00p00p00b | Deep Elem Oubliette     |
 
 ### [Castle Ward](Castle-Ward)
 • Castle
