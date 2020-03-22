@@ -1,12 +1,10 @@
 [Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
-### DMFI Encounters
-de_encounters
-
-### Fugue Plane
-de_fugueplane
-
-### NoAccess
-de_noaccess
+### 
+| ResRef | Name |
+| ------------- |:-----------------------:|
+| de_encounters | DMFI Encounters         |
+| de_fugueplane | Fugue Plane  |
+| de_noaccess   | NoAccess     |
 
 # [Deep Elem](Deep-Elem)
 
