@@ -1,4 +1,5 @@
-[Deep Elem Mines](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
+[Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
+
 # [Deep Elem](Deep-Elem)
 ### [Castle Ward](Castle-Ward)
 • City
