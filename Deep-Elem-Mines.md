@@ -9,17 +9,18 @@ de_fugueplane
 de_noaccess
 
 # [Deep Elem](Deep-Elem)
+
 ## [Stables](Stables)
-
-p00p00p00
-
-• Deep Elem Acquisitions
-
-p00p00p00a
-
-• Deep Elem Oubiette
-
-p00p00p00b
+{|
+| p00p00p00
+| Stables
+|-
+| p00p00p00a
+| Deep Elem Acquisitions
+|-
+| p00p00p00b
+| • Deep Elem Oubiette
+|}
 
 ### [Castle Ward](Castle-Ward)
 • Castle
