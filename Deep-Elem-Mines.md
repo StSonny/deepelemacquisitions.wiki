@@ -1,10 +1,23 @@
 [Deep Elem](Deep-Elem)
+
 [Big Creek](Big-Creek)
+
+[Big Creek Mine](Big-Creek-Mine)
+
 [Breakwater](Breakwater)
-[Cedar Grove](Cedar-Grove)
-[Red Bone](Red-Bone)
-[Shady Grove](Shady-Grove)
-[Trade Ward](Trade-Ward)
+
 [Castle Ward](Castle-Ward)
+
+[Cedar Grove](Cedar-Grove)
+
 [Colosseum](Colosseum)
+
+[Red Bone](Red-Bone)
+
 [Sea Ward](Sea-Ward)
+
+[Shady Grove](Shady-Grove)
+
+[Trade Ward](Trade-Ward)
+
+
