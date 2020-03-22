@@ -1,8 +1,3 @@
-## [Stables](Stables) de_start
-• Deep Elem Acquisitions
-
-• Rural
-
 # [Deep Elem](Deep-Elem)
 ## [Castle Ward](Castle-Ward)
 ## [City of the Dead](City-of-the-Dead)
@@ -26,4 +21,10 @@
 ## [Red Bone Mine](Red-Bone-Mine)
 
 # [Shady Grove](Shady-Grove)
-## [Shady Grove Mine](Shady-Grove-Mine)
+### [Shady Grove Mine](Shady-Grove-Mine)
+
+## [Stables](Stables) de_start
+• Deep Elem Acquisitions
+
+• Rural
+
