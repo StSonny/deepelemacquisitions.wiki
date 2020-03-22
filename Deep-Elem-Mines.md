@@ -1,14 +1,14 @@
+## [Stables](Stables) de_start
+• Deep Elem Acquisitions
+• Rural
+
+
 # [Deep Elem](Deep-Elem)
 ## [Castle Ward](Castle-Ward)
 ## [City of the Dead](City-of-the-Dead)
 ## [Colosseum](Colosseum)
 ## [Dock Ward](Dock-Ward)
-## [Sea Ward](Sea-Ward)
-## [Stables](Stables) test
-• Deep Elem Acquisitions
-
-• Rural sparky encounter(s)
-
+## [Sea Ward](Sea-Ward) p02p03p00
 ## [Trade Ward](Trade-Ward)
 ## [Underground](Underground)
 
