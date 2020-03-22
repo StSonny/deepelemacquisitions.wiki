@@ -1,10 +1,10 @@
 [Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
 ### Misc
 | ResRef | Name |
-| ------------- |:-----------------------:|
-| de_encounters | DMFI Encounters         |
-| de_fugueplane | Fugue Plane             |
-| de_noaccess   | NoAccess                |
+| ------------- |:--------------------:|
+| de_encounters | DMFI Encounters      |
+| de_fugueplane | Fugue Plane          |
+| de_noaccess   | NoAccess             |
 
 # [Deep Elem](Deep-Elem)
 | ResRef     | Name                    |
@@ -37,6 +37,11 @@
 | p00p01p00  | Castle Ward             |
 
 ### [City of the Dead](City-of-the-Dead)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p05p04p00  | City of the Dead        |
+| p05p04p00  | City of the Dead        |
+
 • p05p04p00
 
 • p07p04p00
