@@ -13,13 +13,13 @@ de_noaccess
 ## [Stables](Stables)
 {|
 | p00p00p00
-|| Stables
+| Stables
 |-
 | p00p00p00a
 | Deep Elem Acquisitions
 |-
 | p00p00p00b
-| • Deep Elem Oubiette
+| Deep Elem Oubliette
 |}
 
 ### [Castle Ward](Castle-Ward)
