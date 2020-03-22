@@ -1,4 +1,4 @@
-1	DE_BigCreek
+'1	DE_BigCreek
 2	DE_Breakwater
 3	DE_CedarGrove
 4	DE_RedBone
@@ -6,4 +6,4 @@
 6	DE_TradeWard
 7	DE_CastleWard
 8	DE_Colosseum
-9	DE_RespawnWP
+9	DE_RespawnWP'
