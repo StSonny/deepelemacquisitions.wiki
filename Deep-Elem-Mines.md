@@ -1,34 +1,24 @@
-[Deep Elem](Deep-Elem)
+# [Deep Elem](Deep-Elem)
+## [Castle Ward](Castle-Ward)
+## [City of the Dead](City-of-the-Dead)
+## [Colosseum](Colosseum)
+## [Dock Ward](Dock-Ward)
+## [Sea Ward](Sea-Ward)
+## [Trade Ward](Trade-Ward)
+## [Underground](Underground)
 
-''' [Castle Ward](Castle-Ward)
+# [Big Creek](Big-Creek)
+## [Big Creek Mine](Big-Creek-Mine)
 
-[Big Creek](Big-Creek)
+# [Breakwater](Breakwater)
+## [Breakwater Mine](Breakwater-Mine)
+## [Breakwater Swamp](Breakwater-Swamp)
 
-[Big Creek Mine](Big-Creek-Mine)
+# [Cedar Grove](Cedar-Grove)
+## [Cedar Grove Mine](Cedar-Grove-Mine)
 
-[Breakwater](Breakwater)
+# [Red Bone](Red-Bone)
+## [Red Bone Mine](Red-Bone-Mine)
 
-[Breakwater Mine](Breakwater-Mine)
-
-[Breakwater Swamp](Breakwater-Swamp)
-
-
-[Cedar Grove](Cedar-Grove)
-
-[Cedar Grove Mine](Cedar-Grove-Mine)
-
-[Colosseum](Colosseum)
-
-[Red Bone](Red-Bone)
-
-[Red Bone Mine](Red-Bone-Mine)
-
-[Sea Ward](Sea-Ward)
-
-[Shady Grove](Shady-Grove)
-
-[Shady Grove Mine](Shady-Grove-Mine)
-
-[Trade Ward](Trade-Ward)
-
-
+# [Shady Grove](Shady-Grove)
+## [Shady Grove Mine](Shady-Grove-Mine)
