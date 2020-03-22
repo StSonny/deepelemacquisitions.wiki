@@ -11,9 +11,8 @@ de_noaccess
 # [Deep Elem](Deep-Elem)
 
 ## [Stables](Stables)
-{|
 | p00p00p00
-| Stables
+|| Stables
 |-
 | p00p00p00a
 | Deep Elem Acquisitions
