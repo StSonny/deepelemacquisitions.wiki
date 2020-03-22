@@ -1,7 +1,7 @@
 ## [Stables](Stables) de_start
 • Deep Elem Acquisitions
-• Rural
 
+• Rural
 
 # [Deep Elem](Deep-Elem)
 ## [Castle Ward](Castle-Ward)
