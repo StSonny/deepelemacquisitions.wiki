@@ -1,9 +1,9 @@
-1. 1	DE_BigCreek
-1. 2	DE_Breakwater
-1. 3	DE_CedarGrove
-1. 4	DE_RedBone
-1. 5	DE_ShadyGrove
-1. 6	DE_TradeWard
-1. 7	DE_CastleWard
-1. 8	DE_Colosseum
-1. 9	DE_RespawnWP
+1. DE_BigCreek
+1. DE_Breakwater
+1. DE_CedarGrove
+1. DE_RedBone
+1. DE_ShadyGrove
+1. DE_TradeWard
+1. DE_CastleWard
+1. DE_Colosseum
+1. DE_RespawnWP
