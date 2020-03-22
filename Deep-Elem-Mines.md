@@ -9,9 +9,13 @@
 # [Deep Elem](Deep-Elem)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p00p00p00  | High Road               |
-| p00p00p00  | High Road               |
-| p00p00p00  | High Road               |
+| p02p04p00  | High Road               |
+| p09p03p00  | High Road               |
+| p13p03p00  | High Road               |
+| p14p03p00  | To Breakwater           |
+| p02p04p00  | To Cedar Grove          |
+| p00p03p00  | To Red Bone             |
+| p10p04p00  | To Shady Grove          |
 
 ## [Stables](Stables)
 | ResRef     | Name                    |
@@ -20,12 +24,17 @@
 | p00p00p00a | Deep Elem Acquisitions  |
 | p00p00p00b | Deep Elem Oubliette     |
 
+## [Kings Rest](Kings-Rest)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p00p01p00  | Kings Rest              |
+
 ### [Castle Ward](Castle-Ward)
-• Castle
-
-• City
-
-• City
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p00p01p00  | Castle                  |
+| p00p01p00  | Castle Ward             |
+| p00p01p00  | Castle Ward             |
 
 ### [City of the Dead](City-of-the-Dead)
 • p05p04p00
