@@ -1,94 +1,145 @@
 [Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
-### Misc
+## [Misc Areas](DE-Misc)
 | ResRef | Name |
 | ------------- |:--------------------:|
 | de_encounters | DMFI Encounters      |
 | de_fugueplane | Fugue Plane          |
 | de_noaccess   | NoAccess             |
 
-# [Deep Elem](Deep-Elem)
+## [Deep Elem](Deep-Elem)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
 | p02p04p00  | High Road               |
 | p09p03p00  | High Road               |
 | p13p03p00  | High Road               |
+| p02p00p00  | Sea Ward                |
 | p14p03p00  | To Breakwater           |
 | p02p04p00  | To Cedar Grove          |
 | p00p03p00  | To Red Bone             |
 | p10p04p00  | To Shady Grove          |
+| p01p02p00  | Mage Tower              |
 
-## [Stables](Stables)
+### [Stables](Stables)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
 | p00p00p00  | Stables                 |
 | p00p00p00a | Deep Elem Acquisitions  |
 | p00p00p00b | Deep Elem Oubliette     |
 
-## [Kings Rest](Kings-Rest)
+### [Kings Rest](Kings-Rest)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p00p01p00  | Kings Rest              |
+| p01p00p00  | Kings Rest              |
 
 ### [Castle Ward](Castle-Ward)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p00p01p00  | Castle                  |
-| p00p01p00  | Castle Ward             |
-| p00p01p00  | Castle Ward             |
+| p06p02p00  | Castle                  |
+| p04p02p00  | Castle Ward             |
+| p07p02p00  | Castle Ward             |
 
 ### [City of the Dead](City-of-the-Dead)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
 | p05p04p00  | City of the Dead        |
-| p05p04p00  | City of the Dead        |
-
-• p05p04p00
-
-• p07p04p00
+| p07p04p00  | City of the Dead        |
 
 ### [Colosseum](Colosseum)
-• City
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p04p00p00  | Colosseum               |
 
 ### [Dock Ward](Dock-Ward)
-• City
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p09p02p00  | Dock-Ward               |
+| p10p01p00  | Dock                    |
 
-### [Sea Ward](Sea-Ward) p02p03p00
-• City
+### [Sea Ward](Sea-Ward)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p03p02p00  | Sea Ward                |
+| p02p00p00  | Sea Ward                |
 
 ### [Trade Ward](Trade-Ward)
-• City
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p11p03p00  | Trade Ward              |
 
-### [Underground](Underground)
-• City
+### [Deep Elem Underground](DE-Underground)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p02p04n01  | High Road               |
+| p09p03n01  | High Road               |
+| p13p03n01  | High Road               |
+| p02p00n01  | Sea Ward                |
+| p14p03n01  | To Breakwater           |
+| p02p04n01  | To Cedar Grove          |
+| p00p03n01  | To Red Bone             |
+| p10p04n01  | To Shady Grove          |
+| p01p02n01  | Mage Tower              |
+| p00p00n01  | Stables                 |
+| p01p00n01  | Kings Rest              |
+| p06p02n01  | Castle                  |
+| p04p02n01  | Castle Ward             |
+| p07p02n01  | Castle Ward             |
+| p05p04n01  | City of the Dead        |
+| p07p04n01  | City of the Dead        |
+| p04p00n01  | Colosseum               |
+| p09p02n01  | Dock-Ward               |
+| p10p01n01  | Dock                    |
+| p03p02n01  | Sea Ward                |
+| p02p00n01  | Sea Ward                |
+| p11p03n01  | Trade Ward              |
 
-# [Big Creek](Big-Creek)
-• Rural
+## [Big Creek](Big-Creek)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p01p01n20  | Big Creek Mining Camp   |
+| p02p01n20  | Big Creek               |
+| p04p01n20  | Big Creek               |
 
 ### [Big Creek Mine](Big-Creek-Mine)
-• Underground
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p01p01p21  | Big Creek Mine          |
+| p02p01p21  | Big Creek Mine          |
+| p04p01p21  | Big Creek Mine          |
 
 # [Breakwater](Breakwater)
-• Rural
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p04p04p30  | Breakwater              |
+| p04p04p30  | Breakwater              |
+| p04p04p30  | Breakwater              |
 
 ### [Breakwater Mine](Breakwater-Mine)
-• Underground
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p04p04n29  | Breakwater              |
+| p04p04n29  | Breakwater              |
+| p04p04n29  | Breakwater              |
 
 ### [Breakwater Swamp](Breakwater-Swamp)
-• Swamp
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p04p04n21  | Breakwater Forest       |
+| p04p04n21  | Breakwater Forest       |
+| p04p04n21  | Breakwater Swamp        |
 
-# [Cedar Grove](Cedar-Grove)
+## [Cedar Grove](Cedar-Grove)
 • Rural
 
 ### [Cedar Grove Mine](Cedar-Grove-Mine)
 • Underground
 
-# [Red Bone](Red-Bone)
+## [Red Bone](Red-Bone)
 • Rural
 
 ### [Red Bone Mine](Red-Bone-Mine)
 • Underground
 
-# [Shady Grove](Shady-Grove)
+## [Shady Grove](Shady-Grove)
 • Rural
 
 ### [Shady Grove Mine](Shady-Grove-Mine)
