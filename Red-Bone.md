@@ -5,7 +5,7 @@
 | p03p07p00  | Red Bone | |
 | p05p06p00  | Red Bone | |
 
-### [Red Bone Mine](Red-Bone-Mine)
+### Red Bone Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p07n01  | Red Bone Mine | |
