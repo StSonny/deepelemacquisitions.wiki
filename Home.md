@@ -1,4 +1,4 @@
-Deep Elem Acquisitions; active, diverse, and vibrant assemblage. Its members included Kings, Presidents, Prime Ministers, Statesmen, Generals, Admirals, Supreme Court Chief Justices, corporate CEO’s, opera stars, movie stars, and probably, your next door neighbor. It’s ready to welcome YOU, if in your heart you can answer “yes” to a few simple questions.
+Deep Elem Acquisitions; active, diverse, and vibrant assemblage. Its members included Kings, Presidents, Prime Ministers, Statesmen, Generals, Admirals, Supreme Court Chief Justices, corporate CEO’s, opera stars, movie stars, and probably, your next door neighbor. 
 
 [Deep Elem Mines](Deep-Elem-Mines)
 
