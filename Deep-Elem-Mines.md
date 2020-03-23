@@ -9,11 +9,11 @@
 
 ### [Stables](Stables)
 
-| ResRef     | Name                    |
-| ---------- |:-----------------------:|
-| p08p02p00  | Stables                 |
-| p08p02p00a | Deep Elem Acquisitions  |
-| p08p02p00b | Deep Elem Oubliette     |
+| ResRef     | Name                    | Description |
+| ---------- |:-----------------------:|:-:|
+| p08p02p00  | Stables                 | |
+| p08p02p00a | Deep Elem Acquisitions  | Meeting & Tutotial access areas |
+| p08p02p00b | Deep Elem Oubliette     | |
 
 ## [Deep Elem](Deep-Elem)
 
