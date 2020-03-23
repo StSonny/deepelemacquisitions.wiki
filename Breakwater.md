@@ -15,7 +15,7 @@
 | p28p09n01  | Breakwater Mine | |
 | p29p07n01  | Breakwater Mine | |
 
-### [Breakwater Swamp](Breakwater-Swamp)
+Breakwater Swamp
 | ResRef | Name | Description |
 | - | - |:-:|
 | p28p05p00  | Breakwater Forest | |
