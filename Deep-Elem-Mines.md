@@ -15,43 +15,9 @@ Debug, Development, Meeting & Tutorial
 
 ## [Breakwater](Breakwater)
 ![Breakwater](https://lh3.googleusercontent.com/FAJSmUyZwgY337O5kMMq_gnP2qTX75--Iru-fSDpuAniXReo_jteaIzswDwAW73OmIthMUqSccyJEun6k3zG9W5JuSkGWi931ItlzmDli0_MRCCkRWKmiUT3d9LKtmk23jZvjz5Ayo0ChaRGXroMSfgTE2JRf1h0Yak48cz20ApHySHowSPZ9UiycG2EAIQQoOpjubuBxnGjgyghQ3bECi93ENUPqcwvqd7VP0nO8JIscCrDJhcuMvRApBzQxhn6TkH54QKTPA_aWk5WslyqSQN3UdaYIDYkAG8tJMbbMS7pDQ0KJ3Dr8EpEo_2ktgu_I_aNnZ6rm3QTla0vjUAsxu07N2pK-iHogNAyrNLCliT2tcoDL5e5Fkpdc1ntCaiBKWhaNDjYnjDjXlsrvP2a455rZfevnbRd2lgXA12swE-o-lYRrfNjCPcs4skklb-8ORkGJS6pWua86lOYhLnha9cPQpq8jBOz7qkx402O1goZfVelTZ1JCgL5eF3SgxGD22CgY9XKzj5aUeAuvv17oskmuQxBMjDpTfe8647i08kf73whNcDtCRwfOuPOL3HwX4GcRvqMqssbCc-5t_Baj9LLf8avQ-yg7B_eK6qMSu7p8QD_Jd8PcuLf0JDkVDjMljfDm2kDYr3mjxY0Ol5LPc_5rn7_XQ1Eu6WJSMaaHq8dIOMT8WSbQomKfzAuF25IiTCrkqOeFQv0bf3OpF2uEeT4aAqRLxSnNCBUCsNfNHM7arVRQSOpvg=w270-h263-no)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p30p09p00  | Breakwater Mining Camp | |
-| p27p08p00  | Breakwater | |
-| p28p09p00  | Breakwater | |
-
-### [Breakwater Mine](Breakwater-Mine)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p30p09n01  | Breakwater Mine | |
-| p27p08n01  | Breakwater Mine | |
-| p28p05n01  | Breakwater Mine | |
-| p28p06n01  | Breakwater Mine | |
-| p28p09n01  | Breakwater Mine | |
-| p29p07n01  | Breakwater Mine | |
-
-### [Breakwater Swamp](Breakwater-Swamp)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p28p05p00  | Breakwater Forest | |
-| p29p07p00  | Breakwater Forest | |
-| p30p06p00  | Breakwater Swamp | |
 
 ## [Cedar Grove](Cedar-Grove)
 ![Cedar Grove](https://lh3.googleusercontent.com/3bnupaXL0xLVeFN_ntUx-ghMgY9NxJde5ybBeX0CatqdXu0pb92KjfUlS-pW4RJV4IiDFSJ19Z28qWEc86VMQhhxseWnUKA8CGcAav0sK2IWNTEWj23GSCVk7eJntMphknk3TXEUKo8xWR5LubFBYhvq8BfYcALPwl4GyNFf3iEPqVp_bAXVv4mhd0TJ9_Y7i6gocvWOqS4oUoyHWUCd1NnCdINcvtNxiD3k7Kt0e8yn_SQiu0T66TfqBCu51vin3PamCE67o4wOR1MAygpTAXpiwX__EwJQ13KFFDWNZMipHhtpun-7ArVDWvmf5If31J59ZYx2K8tgalBuW6yaES_9Aqi90TBN9RiVYa2BurvDG5sGvLy70lD4AYCSEYKAHbpfCyoMImMAJiiCsyaBR8Q3-AWsuvHkHLksKpEO2uuTRE07Ho3CzFhulUBHMegnMWz65dXCZMFe_OBvNUrmC9quUXKYrzm_xc-lEFL44Y0dBQbS-trA4gC4rRHLFfgoUfYvWXd4x7Na_wEhZdqhyJPGFkrsjAh10XHRszTBYqv1FNyEZahWbm3-ysFnucNKDM2PEoN9e3E6d95K7Ki0EMmS4BOIIxar_1todAfaGisl0Xwg5Lk2jtOaEQgYuIDG6JXRxYgC9eTvgVC0HeOBtdrdoSYzG-IcFrYUoVvHJeSGcSb8DmWdtRuYzGIxx_GUN1BAMc8lP02pCLPZU3m17EIGvqbXVEemUfnnW4eafhRHcUyK5_JryA=w271-h264-no)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p11p14p00  | Cedar Grove Mining Camp | |
-| p11p12p00  | Cedar Grove | |
-| p10p11p00  | Cedar Grove | |
-
-### [Cedar Grove Mine](Cedar-Grove-Mine)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p11p14n01  | Cedar Grove Mine | |
-| p11p12p00  | Cedar Grove Mine | |
-| p10p11p00  | Cedar Grove Mine | |
 
 ## [Red Bone](Red-Bone)
 ![Red Bone](https://lh3.googleusercontent.com/xm7z2kJRFmYL4rswpSCSbXAQXI60OKOj-uitZRwBN871cCJyhz2RrprBLwEYpYkDmeEJxS4RMCuDx3h7A4wSbpc75EG9hYcD-a7jjemsgLaxk8AnkbE4WP2t9XKgyfJ1w936-Pze73UJX0IvVe8kGPSaBvrVgd5jXiDgTh_inLcmNA-iwf7DxgxWLgUMrgzauQNhiy0lMQRelRqbGZdY8inGK7BPI-OzIyvYpSvV-peLcPC5wGZGd2GmqYWoTr5Zpuv_4T9rFKYLqRJpMbubIqTMsiOtctkOO3qYyXvQKYp_a3UQ6Ohy8E6WHSyA1PuS6CV5yz052OMbZnVw7f9R9kajPAKw8IzAvaDFqWE0ZflPkaig-1QcXkDgYe_AguxAnl9jNgYA1gfj5ZQ2ftecr6HFsKmVVrW2ZbBiGQV1MHUax7vHzAhKsO9VSPtcd8hEQY3U4PJgrgY2ScgLzBz5yOiv26cM57QXoZBfzC1aDPezEhopfpoQ7HB_mIJ78nqBPpGx3kPGvJr-qEgPG6z0BCsBGKHYTEoCb_aHNg_lUbQU_zB7KpPiMlhW4sU1LflDT9Q0xxVAub6KxP9k08bp5r9IOZ0WgcKjyES1i4UPHsjlg86XEXbl0mxA0v1zvAd0WuJzqzguCMSbpaLGgJoNjsDr7kGu_SdcQsoVx9kr_xcrjUSTBunaS5J7pZdQ5YNZVyydM1F2lky968C2j7DALGF3_Dazqs4wR82tYXOugJz9W-6due8tNA=w271-h173-no)
