@@ -1,18 +1,19 @@
-![Deep Elem Mines](https://lh3.googleusercontent.com/2I6pWXNJ3ZMxZZC1kPzJWVx_yqXf4XfV9oOHiNBxueM3V3POUoOeYOhNctv8cyU4uhXnV1f7ewx1pWvQHQ2fYjCFiFEMuPp7iCs3Q6wVuLLasLdG13hZCREF0_WKjg-BIGJQFOW_t_0PE-Jlx0exGD7JnbuwZn9z4KvOmrKn1Ea1zwopRxWbzbn0RKJIHLsVRcYszuDAju1YkGA_kruwpdTXBtRQHhy1uMSwhI0x_BGaTbF25qmx7K_ajT4nQ9H_VHArfD0D1yj3XiHJ8Ej2MCXWs0juS7NIHnNseYhwli5NO2H69_xJVysKRU9iMMr-0p3IolQ9eb7tpD5i8Y-BB7Ue_t_4OUNvxoyD_8UnPdhbB7tAYxTSYHx1I9kX4ra-KM_p4Bm5BveOCowxREli3tr06jBURmlAjIxq76VwZuwkGkYHsUOSEHXPwf4kE8nV2KEMQDl2OGCffF5B6--wBBufOG3eIKces0NFTDrNY6wm9ZpK-9obm5kyVIxRcROMyL2ZaRZp661AsHB2P6mQVJpkwPbYBV0OKhHhMEPKCTIdEZokt-hgiPMU_IKhjzK33emD-dHZHJ9VFkcKuDJqe_zIkGCL87Ij2UVNlP3_8IT0stLA9UzRq0fW25HM0qTMX5TRwiye7j8Zj7H_PBUINJy6A8CVw_2SGmCGt5FYpT0fmzxH1I5LE2KvoR-rKxMMbVVN9ViCMFKLFUf96H7MGXKTU1BodMvOqouD284ki9rxZO2hJ25adA=w1179-h506-no)
-
-### [Stables](Stables)
-| ResRef     | Name                    |
-| ---------- |:-----------------------:|
-| p00p00p00  | Stables                 |
-| p00p00p00a | Deep Elem Acquisitions  |
-| p00p00p00b | Deep Elem Oubliette     |
-
 ## [Misc Areas](DE-Misc)
 | ResRef | Name |
 | ------------- |:--------------------:|
 | de_encounters | DMFI Encounters      |
-| de_fugueplane | Fugue Plane          |
+| de_allegiance | Fugue Plane          |
 | de_noaccess   | NoAccess             |
+
+### [Stables](Stables)
+
+![Deep Elem Mines](https://lh3.googleusercontent.com/2I6pWXNJ3ZMxZZC1kPzJWVx_yqXf4XfV9oOHiNBxueM3V3POUoOeYOhNctv8cyU4uhXnV1f7ewx1pWvQHQ2fYjCFiFEMuPp7iCs3Q6wVuLLasLdG13hZCREF0_WKjg-BIGJQFOW_t_0PE-Jlx0exGD7JnbuwZn9z4KvOmrKn1Ea1zwopRxWbzbn0RKJIHLsVRcYszuDAju1YkGA_kruwpdTXBtRQHhy1uMSwhI0x_BGaTbF25qmx7K_ajT4nQ9H_VHArfD0D1yj3XiHJ8Ej2MCXWs0juS7NIHnNseYhwli5NO2H69_xJVysKRU9iMMr-0p3IolQ9eb7tpD5i8Y-BB7Ue_t_4OUNvxoyD_8UnPdhbB7tAYxTSYHx1I9kX4ra-KM_p4Bm5BveOCowxREli3tr06jBURmlAjIxq76VwZuwkGkYHsUOSEHXPwf4kE8nV2KEMQDl2OGCffF5B6--wBBufOG3eIKces0NFTDrNY6wm9ZpK-9obm5kyVIxRcROMyL2ZaRZp661AsHB2P6mQVJpkwPbYBV0OKhHhMEPKCTIdEZokt-hgiPMU_IKhjzK33emD-dHZHJ9VFkcKuDJqe_zIkGCL87Ij2UVNlP3_8IT0stLA9UzRq0fW25HM0qTMX5TRwiye7j8Zj7H_PBUINJy6A8CVw_2SGmCGt5FYpT0fmzxH1I5LE2KvoR-rKxMMbVVN9ViCMFKLFUf96H7MGXKTU1BodMvOqouD284ki9rxZO2hJ25adA=w1179-h506-no)
+
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p08p02p00  | Stables                 |
+| p08p02p00a | Deep Elem Acquisitions  |
+| p08p02p00b | Deep Elem Oubliette     |
 
 ## [Deep Elem](Deep-Elem)
 
@@ -20,55 +21,54 @@
 
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p02p04p00  | High Road               |
-| p09p03p00  | High Road               |
-| p13p03p00  | High Road               |
-| p02p00p00  | Sea Ward                |
-| p14p03p00  | To Breakwater           |
-| p02p04p00  | To Cedar Grove          |
-| p00p03p00  | To Red Bone             |
-| p10p04p00  | To Shady Grove          |
-| p01p02p00  | Mage Tower              |
+| p11p05p00  | High Road               |
+| p17p05p00  | High Road               |
+| p21p05p00  | High Road               |
+| p22p05p00  | To Breakwater           |
+| p10p06p00  | To Cedar Grove          |
+| p09p05p00  | To Red Bone             |
+| p18p06p00  | To Shady Grove          |
+| p09p04p00  | Mage Tower              |
 
 ### [Kings Rest](Kings-Rest)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p01p00p00  | Kings Rest              |
+| p09p02p00  | Kings Rest              |
 
 ### [Castle Ward](Castle-Ward)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p06p02p00  | Castle                  |
-| p04p02p00  | Castle Ward             |
-| p07p02p00  | Castle Ward             |
+| p14p04p00  | Castle                  |
+| p12p04p00  | Castle Ward             |
+| p15p04p00  | Castle Ward             |
 
 ### [City of the Dead](City-of-the-Dead)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p05p04p00  | City of the Dead        |
-| p07p04p00  | City of the Dead        |
+| p13p06p00  | City of the Dead        |
+| p15p06p00  | City of the Dead        |
 
 ### [Colosseum](Colosseum)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p04p00p00  | Colosseum               |
+| p12p02p00  | Colosseum               |
 
 ### [Dock Ward](Dock-Ward)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p09p02p00  | Dock-Ward               |
-| p10p01p00  | Dock                    |
+| p17p04p00  | Dock-Ward               |
+| p18p03p00  | Dock                    |
 
 ### [Sea Ward](Sea-Ward)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p03p02p00  | Sea Ward                |
-| p02p00p00  | Sea Ward                |
+| p11p04p00  | Sea Ward                |
+| p10p02p00  | Sea Ward Livery         |
 
 ### [Trade Ward](Trade-Ward)
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p11p03p00  | Trade Ward              |
+| p19p05p00  | Trade Ward              |
 
 ### [Deep Elem Underground](DE-Underground)
 
@@ -76,28 +76,26 @@
 
 | ResRef     | Name                    |
 | ---------- |:-----------------------:|
-| p02p04n01  | High Road               |
-| p09p03n01  | High Road               |
-| p13p03n01  | High Road               |
-| p02p00n01  | Sea Ward                |
-| p14p03n01  | To Breakwater           |
-| p02p04n01  | To Cedar Grove          |
-| p00p03n01  | To Red Bone             |
-| p10p04n01  | To Shady Grove          |
-| p01p02n01  | Mage Tower              |
-| p00p00n01  | Stables                 |
-| p01p00n01  | Kings Rest              |
-| p06p02n01  | Castle                  |
-| p04p02n01  | Castle Ward             |
-| p07p02n01  | Castle Ward             |
-| p05p04n01  | City of the Dead        |
-| p07p04n01  | City of the Dead        |
-| p04p00n01  | Colosseum               |
-| p09p02n01  | Dock-Ward               |
-| p10p01n01  | Dock                    |
-| p03p02n01  | Sea Ward                |
-| p02p00n01  | Sea Ward                |
-| p11p03n01  | Trade Ward              |
+| p11p05n01  | High Road               |
+| p17p05n01  | High Road               |
+| p21p05n01  | High Road               |
+| p22p05n01  | To Breakwater           |
+| p10p06n01  | To Cedar Grove          |
+| p09p05n01  | To Red Bone             |
+| p18p06n01  | To Shady Grove          |
+| p09p02n01  | Kings Rest              |
+| p14p04n01  | Castle                  |
+| p12p04n01  | Castle Ward             |
+| p15p04n01  | Castle Ward             |
+| p13p06n01  | City of the Dead        |
+| p15p06n01  | City of the Dead        |
+| p12p02n01  | Colosseum               |
+| p17p04n01  | Dock-Ward               |
+| p18p03n01  | Dock                    |
+| p11p04n01  | Sea Ward                |
+| p10p02n01  | Sea Ward Livery         |
+| p19p05n01  | Trade Ward              |
+
 
 ## [Big Creek](Big-Creek)
 
@@ -141,7 +139,6 @@
 | p04p04n21  | Breakwater Swamp        |
 
 ## [Cedar Grove](Cedar-Grove)
-
 ![Cedar Grove](https://lh3.googleusercontent.com/3bnupaXL0xLVeFN_ntUx-ghMgY9NxJde5ybBeX0CatqdXu0pb92KjfUlS-pW4RJV4IiDFSJ19Z28qWEc86VMQhhxseWnUKA8CGcAav0sK2IWNTEWj23GSCVk7eJntMphknk3TXEUKo8xWR5LubFBYhvq8BfYcALPwl4GyNFf3iEPqVp_bAXVv4mhd0TJ9_Y7i6gocvWOqS4oUoyHWUCd1NnCdINcvtNxiD3k7Kt0e8yn_SQiu0T66TfqBCu51vin3PamCE67o4wOR1MAygpTAXpiwX__EwJQ13KFFDWNZMipHhtpun-7ArVDWvmf5If31J59ZYx2K8tgalBuW6yaES_9Aqi90TBN9RiVYa2BurvDG5sGvLy70lD4AYCSEYKAHbpfCyoMImMAJiiCsyaBR8Q3-AWsuvHkHLksKpEO2uuTRE07Ho3CzFhulUBHMegnMWz65dXCZMFe_OBvNUrmC9quUXKYrzm_xc-lEFL44Y0dBQbS-trA4gC4rRHLFfgoUfYvWXd4x7Na_wEhZdqhyJPGFkrsjAh10XHRszTBYqv1FNyEZahWbm3-ysFnucNKDM2PEoN9e3E6d95K7Ki0EMmS4BOIIxar_1todAfaGisl0Xwg5Lk2jtOaEQgYuIDG6JXRxYgC9eTvgVC0HeOBtdrdoSYzG-IcFrYUoVvHJeSGcSb8DmWdtRuYzGIxx_GUN1BAMc8lP02pCLPZU3m17EIGvqbXVEemUfnnW4eafhRHcUyK5_JryA=w271-h264-no)
 
 • Rural
