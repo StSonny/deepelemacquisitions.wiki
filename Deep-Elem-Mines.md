@@ -2,16 +2,15 @@
 ### [Misc Areas](DE-Misc)
 | ResRef | Name | Description |
 | - | - |:-:|
-| de_encounters | DMFI Encounters | |
-| de_allegiance | Fugue Plane | |
-| de_noaccess   | NoAccess | |
+| de_encounters | DMFI Encounters | DM Custom Encounter(s) |
+| de_allegiance | Fugue Plane | Loss of awareness of one's identity |
+| de_noaccess   | NoAccess | DM & Builders only |
 
 ### [Stables](Stables)
-
 | ResRef | Name | Description |
 | - | - |:-:|
-| p08p02p00  | Stables | |
-| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutotial access areas |
+| p08p02p00  | Stables                | Test / Developement |
+| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutotial access |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
 
 ## [Deep Elem](Deep-Elem)
