@@ -1,0 +1,23 @@
+![Breakwater](https://lh3.googleusercontent.com/FAJSmUyZwgY337O5kMMq_gnP2qTX75--Iru-fSDpuAniXReo_jteaIzswDwAW73OmIthMUqSccyJEun6k3zG9W5JuSkGWi931ItlzmDli0_MRCCkRWKmiUT3d9LKtmk23jZvjz5Ayo0ChaRGXroMSfgTE2JRf1h0Yak48cz20ApHySHowSPZ9UiycG2EAIQQoOpjubuBxnGjgyghQ3bECi93ENUPqcwvqd7VP0nO8JIscCrDJhcuMvRApBzQxhn6TkH54QKTPA_aWk5WslyqSQN3UdaYIDYkAG8tJMbbMS7pDQ0KJ3Dr8EpEo_2ktgu_I_aNnZ6rm3QTla0vjUAsxu07N2pK-iHogNAyrNLCliT2tcoDL5e5Fkpdc1ntCaiBKWhaNDjYnjDjXlsrvP2a455rZfevnbRd2lgXA12swE-o-lYRrfNjCPcs4skklb-8ORkGJS6pWua86lOYhLnha9cPQpq8jBOz7qkx402O1goZfVelTZ1JCgL5eF3SgxGD22CgY9XKzj5aUeAuvv17oskmuQxBMjDpTfe8647i08kf73whNcDtCRwfOuPOL3HwX4GcRvqMqssbCc-5t_Baj9LLf8avQ-yg7B_eK6qMSu7p8QD_Jd8PcuLf0JDkVDjMljfDm2kDYr3mjxY0Ol5LPc_5rn7_XQ1Eu6WJSMaaHq8dIOMT8WSbQomKfzAuF25IiTCrkqOeFQv0bf3OpF2uEeT4aAqRLxSnNCBUCsNfNHM7arVRQSOpvg=w270-h263-no)
+| ResRef | Name | Description |
+| - | - |:-:|
+| p30p09p00  | Breakwater Mining Camp | |
+| p27p08p00  | Breakwater | |
+| p28p09p00  | Breakwater | |
+
+### [Breakwater Mine](Breakwater-Mine)
+| ResRef | Name | Description |
+| - | - |:-:|
+| p30p09n01  | Breakwater Mine | |
+| p27p08n01  | Breakwater Mine | |
+| p28p05n01  | Breakwater Mine | |
+| p28p06n01  | Breakwater Mine | |
+| p28p09n01  | Breakwater Mine | |
+| p29p07n01  | Breakwater Mine | |
+
+### [Breakwater Swamp](Breakwater-Swamp)
+| ResRef | Name | Description |
+| - | - |:-:|
+| p28p05p00  | Breakwater Forest | |
+| p29p07p00  | Breakwater Forest | |
+| p30p06p00  | Breakwater Swamp | |
