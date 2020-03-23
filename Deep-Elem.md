@@ -10,13 +10,15 @@
 | p18p06p00  | To Shady Grove | |
 | p09p04p00  | Mage Tower | |
 
-### StSonny
-1. DE_BigCreek
-1. DE_Breakwater
-1. DE_CedarGrove
-1. DE_RedBone
-1. DE_ShadyGrove
-1. DE_TradeWard
-1. DE_CastleWard
-1. DE_Colosseum
-1. DE_RespawnWP
+### StSonny Locations
+| ResRef | Name | Description |
+| - | - |:-:|
+| DE_BigCreek | |
+| DE_Breakwater | |
+| DE_CedarGrove | |
+| DE_RedBone | |
+| DE_ShadyGrove | |
+| DE_TradeWard | |
+| DE_CastleWard | |
+| DE_Colosseum | |
+| DE_RespawnWP | |
