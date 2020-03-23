@@ -1,5 +1,3 @@
-[Documentation](https://docs.google.com/spreadsheets/d/1bNHsPClag9kxi4X3qT5TAQoS7yh_BNAIW5xljdBArtM/edit?usp=sharing)
-
 ## [Misc Areas](DE-Misc)
 | ResRef | Name |
 | ------------- |:--------------------:|
