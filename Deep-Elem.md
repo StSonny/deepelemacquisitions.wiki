@@ -13,12 +13,12 @@
 ### StSonny Locations
 | ResRef | Name | Description |
 | - | - |:-:|
-| DE_BigCreek | |
-| DE_Breakwater | |
-| DE_CedarGrove | |
-| DE_RedBone | |
-| DE_ShadyGrove | |
-| DE_TradeWard | |
-| DE_CastleWard | |
-| DE_Colosseum | |
-| DE_RespawnWP | |
+| p08p02p00  | DE_BigCreek   | Stables |
+| p22p05p00  | DE_Breakwater | To Breakwater |
+| p10p06p00  | DE_CedarGrove | To Cedar Grove |
+| p09p05p00  | DE_RedBone    | To Red Bone |
+| p18p06p00  | DE_ShadyGrove | To Shady Grove |
+| p19p05p00  | DE_TradeWard  | Trade Ward |
+| p14p04p00  | DE_CastleWard | Castle |
+| p12p02p00  | DE_Colosseum  | Colosseum |
+| p09p02p00  | DE_RespawnWP  | Kings Rest |
