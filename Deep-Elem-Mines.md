@@ -12,18 +12,6 @@ Debug, Development, Meeting & Tutorial
 
 ## [Big Creek](Big-Creek)
 ![Big Creek](https://lh3.googleusercontent.com/SdNIy4lkhjb8JMWakrP25EmfHNNwin_COX8nub3ExucQ_5Mhw1O8bOIqxWqlJADY7glXqWPgpO8H-5JDOoY04opV7SYxglP52iy46oLlqKlgn9rGEIcYSnJ9ac4YKGyI1j-xv125u2-wO5fBfNIBkx7SGxGC054SD1qDNoc9gum4Mdl_v8kaNrBXJIxfglwojQF3j9vuN2brzg6TU4hWQCDwltj-zItxF92NHelmBxCOafWUsO2pn8RdxDdE5iMJ1Z0bC7spgy04mylczJiiErv6kgvuUpA4bn1iXqIWcUm8bzhghi6VWJwUsTNUNfkcWz-zGTJkW2SAuSs69C-bWNHT76h1Txo3YRIxkc7eXvA70-29PTqPKmo3lx8gNzljhQdDU5r6E2RfOwlFMutg1on-TCVJb0eE_5hQ5C5LPil9XGnazCTW5lDO3wjSoohmd6zSIruIVdReOnX9-4okaDE2clw96IWm27FZ7nOvGPvhXVMi8IZjcFIDnBKr6atCZ-TQOJmmM-2cDAFs5KER-fiEpayCvH-c4WvZjd3vBWlIF_zSrOkBhui-k2pO44fgIVDmK2fZfmzlogKjPOazQ5UX9sOcMsQuz44vjz9bI-ppwJEi_rtsnO1kYTxkSBr2M6AhOeAKqVFhLQmRkAhEcKdMNrFtlcmaC-s9_0J1nqPzRxWXDQniQxcLADRhtDzJ-yuDwK-0pnHMfaysUh1Ed2HZ1zYdH952vcZW4SZJy0FUuV0G02qYRg=w270-h175-no)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p02p02p00  | Big Creek Mining Camp | |
-| p03p02p00  | Big Creek | |
-| p05p02p00  | Big Creek | |
-
-### [Big Creek Mine](Big-Creek-Mine)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p02p02n01  | Big Creek Mine | |
-| p03p02n01  | Big Creek Mine | |
-| p05p02n01  | Big Creek Mine | |
 
 ## [Breakwater](Breakwater)
 ![Breakwater](https://lh3.googleusercontent.com/FAJSmUyZwgY337O5kMMq_gnP2qTX75--Iru-fSDpuAniXReo_jteaIzswDwAW73OmIthMUqSccyJEun6k3zG9W5JuSkGWi931ItlzmDli0_MRCCkRWKmiUT3d9LKtmk23jZvjz5Ayo0ChaRGXroMSfgTE2JRf1h0Yak48cz20ApHySHowSPZ9UiycG2EAIQQoOpjubuBxnGjgyghQ3bECi93ENUPqcwvqd7VP0nO8JIscCrDJhcuMvRApBzQxhn6TkH54QKTPA_aWk5WslyqSQN3UdaYIDYkAG8tJMbbMS7pDQ0KJ3Dr8EpEo_2ktgu_I_aNnZ6rm3QTla0vjUAsxu07N2pK-iHogNAyrNLCliT2tcoDL5e5Fkpdc1ntCaiBKWhaNDjYnjDjXlsrvP2a455rZfevnbRd2lgXA12swE-o-lYRrfNjCPcs4skklb-8ORkGJS6pWua86lOYhLnha9cPQpq8jBOz7qkx402O1goZfVelTZ1JCgL5eF3SgxGD22CgY9XKzj5aUeAuvv17oskmuQxBMjDpTfe8647i08kf73whNcDtCRwfOuPOL3HwX4GcRvqMqssbCc-5t_Baj9LLf8avQ-yg7B_eK6qMSu7p8QD_Jd8PcuLf0JDkVDjMljfDm2kDYr3mjxY0Ol5LPc_5rn7_XQ1Eu6WJSMaaHq8dIOMT8WSbQomKfzAuF25IiTCrkqOeFQv0bf3OpF2uEeT4aAqRLxSnNCBUCsNfNHM7arVRQSOpvg=w270-h263-no)
