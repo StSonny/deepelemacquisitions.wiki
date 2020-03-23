@@ -5,7 +5,7 @@
 | p27p08p00  | Breakwater | |
 | p28p09p00  | Breakwater | |
 
-### [Breakwater Mine](Breakwater-Mine)
+### Breakwater Underground
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p09n01  | Breakwater Mine | |
