@@ -4,13 +4,13 @@
 | - | - |:-:|
 | de_encounters | DMFI Encounters | DM Custom Encounter(s) |
 | de_allegiance | Fugue Plane | Loss of awareness of one's identity |
-| de_noaccess   | NoAccess | DM & Builders only |
+| de_noaccess   | No Access | DM & Builders only |
 
 ### [Stables](Stables)
 | ResRef | Name | Description |
 | - | - |:-:|
-| p08p02p00  | Stables                | Test / Developement |
-| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutotial access |
+| p08p02p00  | Stables                | Test / Development |
+| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutorial access |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
 
 ## [Deep Elem](Deep-Elem)
