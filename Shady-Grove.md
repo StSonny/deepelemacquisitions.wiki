@@ -6,7 +6,7 @@
 | p19p12p00  | Shady Grove | |
 | p20p13p00  | Shady Grove | |
 
-### [Shady Grove Mine](Shady-Grove-Mine)
+### Shady Grove Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p14n01  | Shady Grove Mine | |
