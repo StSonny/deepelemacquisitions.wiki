@@ -10,14 +10,6 @@ Debug, Development, Meeting & Tutorial
 # [Deep Elem](Deep-Elem)
 ![Deep Elem](https://lh3.googleusercontent.com/fVDaCev5k7r3skCcrLAhYOvxr82G54nJCcG3MXPumiIfd3ZHXYhIj3scyKy2wFL7dcZk7pXqJbB7qw1G2J1uzvhByZxmJpfRaMbepQ-r4LndS6rLmUdJkNMN7xfNHf2kyBEbezMJR02ijIZt82NR2DcnF-_knryNxuoqqGlVbUSHNxG2l0RrHpRiWsElx8n8B7z4OMeweTIKCRizMPdKUVhxPE3x1D8HSVVQ-WKrW5xN-2fscGeXXqhYtkhKR_aS_XTj89WUfbTTgbOv_NCUjQRAveVZ4gs21KVp4sv017c39gcaa60k6FmaqCpk6iZObxtAHqh8qew0_E7yI6lSCwyWIMHdim6tTdjF4jE4B4GwxP9c5DRmJIpw3xcRULCnUBkfMRWnGt9NV2oNlnqCFoaQTzayzjed9ZzEtiX0IIRcZ-gLjpK9AYuyNjjhC_cxsbTSeGAPIgOAzawkIwK-3Zp-IhkFXYtrFvacvRJ6oJ9keINsXmtk7uQ6pN_nIoURtF46NKUPZjxoe55pmfXFYnUVdx4zHiGgjSVmVZi0jswA0h04KZrX6EAXeMIFhcz2A7B4AwQT0hBm1Xq_ju9Mfxo2mcHoDAjr2MhYldvjtsXRz8RlxV63NvOthoxxcjScD-tOoXZGErH_2YMjLSPnw1oyrnXsOhR5pjJLzFiZppCLqzGluea70-qjqtROeXhxqQy0xmBZV8JJvGHp1j91AvbD2erbHFq9UiAa2AJxrJnggJKlhU7tEA=w934-h325-no)
 
-### [Kings Rest](Kings-Rest)
-### [Castle Ward](Castle-Ward)
-### [City of the Dead](City-of-the-Dead)
-### [Colosseum](Colosseum)
-### [Dock Ward](Dock-Ward)
-### [Sea Ward](Sea-Ward)
-### [Trade Ward](Trade-Ward)
-
 ## [Big Creek](Big-Creek)
 ![Big Creek](https://lh3.googleusercontent.com/SdNIy4lkhjb8JMWakrP25EmfHNNwin_COX8nub3ExucQ_5Mhw1O8bOIqxWqlJADY7glXqWPgpO8H-5JDOoY04opV7SYxglP52iy46oLlqKlgn9rGEIcYSnJ9ac4YKGyI1j-xv125u2-wO5fBfNIBkx7SGxGC054SD1qDNoc9gum4Mdl_v8kaNrBXJIxfglwojQF3j9vuN2brzg6TU4hWQCDwltj-zItxF92NHelmBxCOafWUsO2pn8RdxDdE5iMJ1Z0bC7spgy04mylczJiiErv6kgvuUpA4bn1iXqIWcUm8bzhghi6VWJwUsTNUNfkcWz-zGTJkW2SAuSs69C-bWNHT76h1Txo3YRIxkc7eXvA70-29PTqPKmo3lx8gNzljhQdDU5r6E2RfOwlFMutg1on-TCVJb0eE_5hQ5C5LPil9XGnazCTW5lDO3wjSoohmd6zSIruIVdReOnX9-4okaDE2clw96IWm27FZ7nOvGPvhXVMi8IZjcFIDnBKr6atCZ-TQOJmmM-2cDAFs5KER-fiEpayCvH-c4WvZjd3vBWlIF_zSrOkBhui-k2pO44fgIVDmK2fZfmzlogKjPOazQ5UX9sOcMsQuz44vjz9bI-ppwJEi_rtsnO1kYTxkSBr2M6AhOeAKqVFhLQmRkAhEcKdMNrFtlcmaC-s9_0J1nqPzRxWXDQniQxcLADRhtDzJ-yuDwK-0pnHMfaysUh1Ed2HZ1zYdH952vcZW4SZJy0FUuV0G02qYRg=w270-h175-no)
 | ResRef | Name | Description |
