@@ -27,9 +27,20 @@
 ### [Stables](Stables)
 | ResRef | Name | Description |
 | - | - |:-:|
-| p08p02p00  | Stables                | Test / Development |
-| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutorial access |
-| p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
+| p08p02p00      | Stables                |  |
+| p08p02p00a     | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p08p02p00b     | Deep Elem Oubliette    | Jail/Dungeon |
+| de_animals     | Animals                | Tutorial / Development |
+| de_magic       | Dead and Wild Magic    | Tutorial / Development |
+| de_enchanting  | Enchanting             | Tutorial / Development |
+| de_gems        | Gem Cutting            | Tutorial / Development |
+| de_mines       | Mines                  | Tutorial / Development |
+| de_outdoors    | Outdoors               | Tutorial / Development |
+| de_shops       | Shops                  | Tutorial / Development |
+| de_smithy      | Smithy                 | Tutorial / Development |
+| de_weather     | Weather                | Tutorial / Development |
+| de_woodworking | Woodworking            | Tutorial / Development |
+
 
 ## [Deep Elem](Deep-Elem)
 ![Deep Elem](https://lh3.googleusercontent.com/fVDaCev5k7r3skCcrLAhYOvxr82G54nJCcG3MXPumiIfd3ZHXYhIj3scyKy2wFL7dcZk7pXqJbB7qw1G2J1uzvhByZxmJpfRaMbepQ-r4LndS6rLmUdJkNMN7xfNHf2kyBEbezMJR02ijIZt82NR2DcnF-_knryNxuoqqGlVbUSHNxG2l0RrHpRiWsElx8n8B7z4OMeweTIKCRizMPdKUVhxPE3x1D8HSVVQ-WKrW5xN-2fscGeXXqhYtkhKR_aS_XTj89WUfbTTgbOv_NCUjQRAveVZ4gs21KVp4sv017c39gcaa60k6FmaqCpk6iZObxtAHqh8qew0_E7yI6lSCwyWIMHdim6tTdjF4jE4B4GwxP9c5DRmJIpw3xcRULCnUBkfMRWnGt9NV2oNlnqCFoaQTzayzjed9ZzEtiX0IIRcZ-gLjpK9AYuyNjjhC_cxsbTSeGAPIgOAzawkIwK-3Zp-IhkFXYtrFvacvRJ6oJ9keINsXmtk7uQ6pN_nIoURtF46NKUPZjxoe55pmfXFYnUVdx4zHiGgjSVmVZi0jswA0h04KZrX6EAXeMIFhcz2A7B4AwQT0hBm1Xq_ju9Mfxo2mcHoDAjr2MhYldvjtsXRz8RlxV63NvOthoxxcjScD-tOoXZGErH_2YMjLSPnw1oyrnXsOhR5pjJLzFiZppCLqzGluea70-qjqtROeXhxqQy0xmBZV8JJvGHp1j91AvbD2erbHFq9UiAa2AJxrJnggJKlhU7tEA=w934-h325-no)
