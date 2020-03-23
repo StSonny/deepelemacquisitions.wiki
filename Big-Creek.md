@@ -5,7 +5,7 @@
 | p03p02p00  | Big Creek | |
 | p05p02p00  | Big Creek | |
 
-### Big Creek Underground
+### Big Creek Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02n01  | Big Creek Mine | |
