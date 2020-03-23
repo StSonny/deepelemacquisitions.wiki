@@ -4,3 +4,10 @@
 | p02p02p00  | Big Creek Mining Camp | |
 | p03p02p00  | Big Creek | |
 | p05p02p00  | Big Creek | |
+
+### [Big Creek Mine](Big-Creek-Mine)
+| ResRef | Name | Description |
+| - | - |:-:|
+| p02p02n01  | Big Creek Mine | |
+| p03p02n01  | Big Creek Mine | |
+| p05p02n01  | Big Creek Mine | |
