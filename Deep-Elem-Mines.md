@@ -1,5 +1,12 @@
 ![Deep Elem Mines](https://lh3.googleusercontent.com/2I6pWXNJ3ZMxZZC1kPzJWVx_yqXf4XfV9oOHiNBxueM3V3POUoOeYOhNctv8cyU4uhXnV1f7ewx1pWvQHQ2fYjCFiFEMuPp7iCs3Q6wVuLLasLdG13hZCREF0_WKjg-BIGJQFOW_t_0PE-Jlx0exGD7JnbuwZn9z4KvOmrKn1Ea1zwopRxWbzbn0RKJIHLsVRcYszuDAju1YkGA_kruwpdTXBtRQHhy1uMSwhI0x_BGaTbF25qmx7K_ajT4nQ9H_VHArfD0D1yj3XiHJ8Ej2MCXWs0juS7NIHnNseYhwli5NO2H69_xJVysKRU9iMMr-0p3IolQ9eb7tpD5i8Y-BB7Ue_t_4OUNvxoyD_8UnPdhbB7tAYxTSYHx1I9kX4ra-KM_p4Bm5BveOCowxREli3tr06jBURmlAjIxq76VwZuwkGkYHsUOSEHXPwf4kE8nV2KEMQDl2OGCffF5B6--wBBufOG3eIKces0NFTDrNY6wm9ZpK-9obm5kyVIxRcROMyL2ZaRZp661AsHB2P6mQVJpkwPbYBV0OKhHhMEPKCTIdEZokt-hgiPMU_IKhjzK33emD-dHZHJ9VFkcKuDJqe_zIkGCL87Ij2UVNlP3_8IT0stLA9UzRq0fW25HM0qTMX5TRwiye7j8Zj7H_PBUINJy6A8CVw_2SGmCGt5FYpT0fmzxH1I5LE2KvoR-rKxMMbVVN9ViCMFKLFUf96H7MGXKTU1BodMvOqouD284ki9rxZO2hJ25adA=w1179-h506-no)
 
+### [Stables](Stables)
+| ResRef     | Name                    |
+| ---------- |:-----------------------:|
+| p00p00p00  | Stables                 |
+| p00p00p00a | Deep Elem Acquisitions  |
+| p00p00p00b | Deep Elem Oubliette     |
+
 ## [Misc Areas](DE-Misc)
 | ResRef | Name |
 | ------------- |:--------------------:|
@@ -22,13 +29,6 @@
 | p00p03p00  | To Red Bone             |
 | p10p04p00  | To Shady Grove          |
 | p01p02p00  | Mage Tower              |
-
-### [Stables](Stables)
-| ResRef     | Name                    |
-| ---------- |:-----------------------:|
-| p00p00p00  | Stables                 |
-| p00p00p00a | Deep Elem Acquisitions  |
-| p00p00p00b | Deep Elem Oubliette     |
 
 ### [Kings Rest](Kings-Rest)
 | ResRef     | Name                    |
