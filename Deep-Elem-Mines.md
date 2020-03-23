@@ -2,29 +2,7 @@
 ### Underground
 ![Deep Elem Underground](https://lh3.googleusercontent.com/1lo_UZEBcb0deOBRMP4Q0ajNj2Wgm9QHO7XJBZ6BjTZnJZUxRXQKbY9SFcLcwgY7K31XvjIiIeQm32xqDkrr0Fq8rkKX6VQEbhrXTFuskcUMt6XkF-NHrzssODUM1eL1TBZ9nDYl_3btiuoc_8YcDdtv3Ltp_L_j9ize93ZZ6GX6UZYFx3zRRsX438uwdn1_LhSo129yhsQayvuTkiRQ-m0asOYAwHGDG91uWgkzZPpsP9U6EaeVes2QouDa59H1ZVJ3aWw8bdSoVLnUKZ68nsXHXmyyz5MpShfdeVkEsTNm8Pjg91KsNjmISU9EVq3GjoL1oqVYZ_NYrC3jnKXW606Mt4PRHp4ZLNpzFse7gyRl6dwLrKcJfQhrQu_JtwzzaRtKuO4k2p_kiEJKJqOyk4wq9Izd7OcYx6wOMkBN8-kDDhcKJGcwQCq5bAZVk0tbquJf9qhDXAXzUfaM45-8jB51R_232aFIsFloOMB-eMDFh2lpTFo-oDk4NBZaEzkaD_k-2pnpaiQX4R-cZvYBvHQ5ZksBsY99VCyAJFkD8QoT1yuRsZDOIu89_rpRjztAYrXAyIX3dY4iiMDjLVLHrRTBMksCfgBHFqE0W8SHXNSjtzHTYRkA8HLVOSnmLqrIQN5UdvAV4fHWMRsNgk_CWBy6QHtYnGukD8npvbvsFz_xhKrODeCslHUxCYne73TehHApx0YRrKeo9l1ZsVXn2et_1LGhxOTA7jAtHTpPV4thh8nV_ib0jw=w1181-h505-no)
 ### [Misc Areas](DE-Misc)
-| ResRef | Name | Description |
-| - | - |:-:|
-| de_encounters  | DMFI Encounters        | DM Custom Encounter(s) |
-| de_allegiance  | Fugue Plane            | Loss of awareness of one's identity |
-| de_noaccess    | No Access              | DM & Builders only |
-| area500sparky  | Commoner               | Sparky Spawner |
-| area501sparky  | Herbivore              | Sparky Spawner |
-| area502sparky  | Carnivore              | Sparky Spawner |
-| area503sparky  | Merchant               | Sparky Spawner |
-| area504sparky  | Defender               | Sparky Spawner |
-| area505sparky  | Hostile                | Sparky Spawner |
-| de_city_int    | [CEP] Interior, City   | Build Template |
-| de_city_ext    | [CEP] Exterior, City   | Build Template |
-| de_castle_int  | [CEP] Interior, Castle | Build Template |
-| de_tower_int   | [CEP] Interior, Tower  | Build Template |
-| de_wall_int    | [CEP] Interior, Wall   | Build Template |
-| de_rural       | [CEP] Rural            | Build Template |
-| de_swamp       | [CEP] Swamp            | Build Template |
-| de_underground | [CEP] Underground      | Build Template |
-| de_mine        | [CEP] Mine             | Build Template |
-| de_inn         | Inn                    | Build Template |
-| de_library     | Library                | Build Template |
-| de_pcshop      | PC Shop                | Build Template |
+Miscellaneous Systems and Build Templates
 
 ### [Stables](Stables)
 | ResRef | Name | Description |
