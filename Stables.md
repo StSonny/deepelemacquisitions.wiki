@@ -1,4 +1,4 @@
-### [Stables](Stables)
+### Stables; Debug, Development, Meeting & Tutorial 
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02p00      | Stables                |  |
