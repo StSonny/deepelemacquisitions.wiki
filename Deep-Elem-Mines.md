@@ -21,32 +21,5 @@ Debug, Development, Meeting & Tutorial
 
 ## [Red Bone](Red-Bone)
 ![Red Bone](https://lh3.googleusercontent.com/xm7z2kJRFmYL4rswpSCSbXAQXI60OKOj-uitZRwBN871cCJyhz2RrprBLwEYpYkDmeEJxS4RMCuDx3h7A4wSbpc75EG9hYcD-a7jjemsgLaxk8AnkbE4WP2t9XKgyfJ1w936-Pze73UJX0IvVe8kGPSaBvrVgd5jXiDgTh_inLcmNA-iwf7DxgxWLgUMrgzauQNhiy0lMQRelRqbGZdY8inGK7BPI-OzIyvYpSvV-peLcPC5wGZGd2GmqYWoTr5Zpuv_4T9rFKYLqRJpMbubIqTMsiOtctkOO3qYyXvQKYp_a3UQ6Ohy8E6WHSyA1PuS6CV5yz052OMbZnVw7f9R9kajPAKw8IzAvaDFqWE0ZflPkaig-1QcXkDgYe_AguxAnl9jNgYA1gfj5ZQ2ftecr6HFsKmVVrW2ZbBiGQV1MHUax7vHzAhKsO9VSPtcd8hEQY3U4PJgrgY2ScgLzBz5yOiv26cM57QXoZBfzC1aDPezEhopfpoQ7HB_mIJ78nqBPpGx3kPGvJr-qEgPG6z0BCsBGKHYTEoCb_aHNg_lUbQU_zB7KpPiMlhW4sU1LflDT9Q0xxVAub6KxP9k08bp5r9IOZ0WgcKjyES1i4UPHsjlg86XEXbl0mxA0v1zvAd0WuJzqzguCMSbpaLGgJoNjsDr7kGu_SdcQsoVx9kr_xcrjUSTBunaS5J7pZdQ5YNZVyydM1F2lky968C2j7DALGF3_Dazqs4wR82tYXOugJz9W-6due8tNA=w271-h173-no)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p02p07p00  | Red Bone Mining Camp | |
-| p03p07p00  | Red Bone | |
-| p05p06p00  | Red Bone | |
-
-### [Red Bone Mine](Red-Bone-Mine)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p02p07n01  | Red Bone Mine | |
-| p03p07n01  | Red Bone Mine | |
-| p05p06n01  | Red Bone Mine | |
 
 ## [Shady Grove](Shady-Grove)
-![Shady Grove](https://lh3.googleusercontent.com/uldudEhb6cmH2-g8BGmcR3Z73ySJcg-cOSP09B8MDYyv_xSFjzI-VeXpCz01IWPHZ9K2X6_GdptAfczVzbFL6Uz5ilGwLUOvAMt98p-qk7sw962L5BAtVvr6-Yz3dmJwcg5CySyOAOK-SS0I-75CpdqrHB4KhD8Xfs3vSc2zMx7kPv__k1pKCIeoiN9g6ByXRJJbwfjPfYTL9tjUbPEyER5KqsTLm00pIO_45Vw998xXrt0xKmdQq2lm08yKRUxtRcuLWGS5QlUuhnpFRffXGl8YHJWDlyY5g4QWpiEf_KplNM3CqUq5SEWMYP28YUCSGjMq-Ds8tsmRGWugPreGfN7aixcZ77IaEM5pxiQ7fbwgY_wtj5oI7Eii9LssIay6ZwpeN3NcNhBsO9W19xtczrRIMS1DnrxH-4xdFGuakb8fbVzR4HTXmrhWppDVmtftJs_x5XSXSy6DvuPN-DKEjZEenRfoCEfdIa1WDxo6PWYFEOARdKcO7QjnzzlAMYF2eMOKlSBSfHNynJwIyYgeFoEnevo4jKQaScI6hdDP4HuMsbY8lbu6Kxa-aL4VxNvknor_paEi1S03Q_f6gaIAT_GGNUBHx7jYsLwxXZ8Fn8-4kPPXnJdmTNHXtUlkIa5OypLkCUafBx87deCdzWgLfGpqT2nkfYh3A8IGiXIHki2dxdxmgzMSrsQNipTnDnsoRl60sxK40dLBiQ6xQhu7lGsYVZYGkwYUgFeCtK12FbzCOVZ-tcdclg=w267-h266-no)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p19p14p00  | Shady Grove Mining Camp | |
-| p18p11p00  | Shady Grove | |
-| p19p12p00  | Shady Grove | |
-| p20p13p00  | Shady Grove | |
-
-### [Shady Grove Mine](Shady-Grove-Mine)
-| ResRef | Name | Description |
-| - | - |:-:|
-| p19p14n01  | Shady Grove Mine | |
-| p18p11n01  | Shady Grove Mine | |
-| p19p12n01  | Shady Grove Mine | |
-| p20p13n01  | Shady Grove Mine | |
