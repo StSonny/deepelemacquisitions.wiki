@@ -27,3 +27,5 @@
 | p18p06p00  | To Shady Grove | |
 | p18p06n01  | To Shady Grove Underground | |
 | p09p04p00  | Mage Tower | |
+| p09p02p00  | Kings Rest | |
+| p09p02n01  | Kings Rest Underground | |
