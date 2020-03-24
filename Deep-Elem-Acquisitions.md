@@ -39,3 +39,5 @@
 | de_smithy      | Smithy                 | Tutorial / Development |
 | de_weather     | Weather                | Tutorial / Development |
 | de_woodworking | Woodworking            | Tutorial / Development |
+
+### • dmfi_custom_enc
