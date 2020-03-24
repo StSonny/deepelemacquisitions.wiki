@@ -10,7 +10,6 @@
 | area503sparky   | Merchant                | Sparky Spawner |
 | area504sparky   | Defender                | Sparky Spawner |
 | area505sparky   | Hostile                 | Sparky Spawner |
-| ResRef | Name | Description |
 | de_template01   | [CEP] Rural             | Build Template |
 | de_template02   | [CEP] Exterior, City    | Build Template |
 | de_template03   | [CEP] Interior, Wall    | Build Template |
@@ -23,7 +22,6 @@
 | de_template51   | Mining Camp             | Build Template |
 | de_template52   | Library                 | Build Template |
 | de_template53   | PC Shop                 | Build Template |
-| ResRef | Name | Description |
 | de_tutorial01   | Animals                 | Tutorial / Development |
 | de_tutorial02   | Dead and Wild Magic     | Tutorial / Development |
 | de_tutorial03   | Enchanting              | Tutorial / Development |
