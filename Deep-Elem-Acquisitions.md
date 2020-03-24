@@ -33,7 +33,7 @@
 | de_tutorial09   | Weather                 | Tutorial / Development |
 | de_tutorial10   | Woodworking             | Tutorial / Development |
 
-### Stables; Debug, Development, Meeting & Tutorial 
+### Stables; Debug, Development & Meeting
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02p00      | Stables                |  |
