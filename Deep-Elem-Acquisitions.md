@@ -40,4 +40,7 @@
 | p08p02p00a     | Deep Elem Acquisitions | Meeting & Tutorial access |
 | p08p02p00b     | Deep Elem Oubliette    | Jail/Dungeon |
 
-### • dmfi_custom_enc
+### • de_custom_enc
+DMFI custom encounter area
+Jail
+
