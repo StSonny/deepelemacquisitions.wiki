@@ -10,20 +10,18 @@
 ### Connections & Misc
 | ResRef | Name | Description |
 | - | - |:-:|
-| p11p05p00  | High Road | |
-| p11p05n01  | High Road Underground | |
-| p17p05p00  | High Road | |
-| p17p05n01  | High Road Underground | |
-| p21p05p00  | High Road | |
-| p21p05n01  | High Road Underground | |
-| p22p05p00  | To Breakwater | |
-| p22p05n01  | To Swamp Underground | |
-| p10p06p00  | To Cedar Grove | |
-| p10p06n01  | To Cedar Grove Underground | |
-| p09p05p00  | To Red Bone | |
-| p09p05n01  | To Red Bone Underground | |
-| p18p06p00  | To Shady Grove | |
-| p18p06n01  | To Shady Grove Underground | |
-| p09p04p00  | Mage Tower | |
-| p09p02p00  | Kings Rest | |
-| p09p02n01  | Kings Rest Underground | |
+| p11p05p00  | High Road West | |
+| p11p05n01  | High Road West Underground | |
+| p17p05p00  | High Road East | |
+| p17p05n01  | High Road East Underground | |
+| p21p05p00  | High Road Bridge | |
+| p21p05n01  | High Road Bridge Underground | |
+| p22p05p00  | East Gate | To Breakwater |
+| p22p05n01  | East Gate Underground | |
+| p23p05p00  | Road to Breakwater | |
+| p10p06p00  | Road to Cedar Grove | |
+| p10p06n01  | Road to Cedar Grove Underground | |
+| p09p05p00  | Road to Red Bone | |
+| p09p05n01  | Road to Red Bone Underground | |
+| p18p06p00  | Road to Shady Grove | |
+| p18p06n01  | Road to Shady Grove Underground | |
