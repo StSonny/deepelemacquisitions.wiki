@@ -3,6 +3,10 @@
 | - | - |:-:|
 | alleyslink_pw_ba| alleyslink_pw_base_v2             | x-+ Alleyslink's PW Base v2.0: CEP Area Zero |
 |                 |                                   |                                              |
+| p08p02p00      | Stables                |  |
+| p08p02p00a     | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p08p02p00b     | Deep Elem Oubliette    | Jail/Dungeon |
+|                 |                                   |                                              |
 | de_custom_enc   | DMFI Custom Encounters            | DMFI Custom Encounters                       |
 | de_noaccess     | +- No Access                      | DM & Builders only                           |
 | de_allegiance   | +)xx[::::> Fugue Plane <::::]xx(+ | Loss of awareness of one's identity          |
@@ -28,16 +32,3 @@
 | de_tutorial08   | Smithy                  | Tutorial / Development |
 | de_tutorial09   | Weather                 | Tutorial / Development |
 | de_tutorial10   | Woodworking             | Tutorial / Development |
-
-### Stables; Debug, Development & Meeting
-| ResRef | Name | Description |
-| - | - |:-:|
-| p08p02p00      | Stables                |  |
-| p08p02p00a     | Deep Elem Acquisitions | Meeting & Tutorial access |
-| p08p02p00b     | Deep Elem Oubliette    | Jail/Dungeon |
-
-### • de_custom_enc
-DMFI custom encounter area
-
-Jail
-
