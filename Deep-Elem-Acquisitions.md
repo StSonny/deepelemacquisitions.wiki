@@ -1,7 +1,7 @@
 ### Miscellaneous Systems and Build Templates
 | ResRef | Name | Description |
 | - | - |:-:|
-| alleyslink_pw_ba | alleyslink_pw_base_v2 | x-+ Alleyslink's PW Base v2.0: CEP Area Zero |
+| alleyslink_pw_ba | alleyslink_pw_base_v2  | Alleyslink's PW Base v2.0: CEP Area Zero |
 | p09p02p00a       | Kings Rest Tavern      | Start |
 | p09p02p00        | Kings Rest | |
 | p09p02n01        | Kings Rest Underground | |
