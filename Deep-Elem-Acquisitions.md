@@ -14,10 +14,10 @@
 | area504sparky   | x-+ 504 Defender        | Sparky Spawner |
 | area505sparky   | x-+ 505 Hostile         | Sparky Spawner |
 |                 |                         |                |
-| de_template50   | Inn                     | Build Template |
-| de_template51   | Mining Camp             | Build Template |
-| de_template52   | Library                 | Build Template |
-| de_template53   | PC Shop                 | Build Template |
+| de_interiors0   | x-+ Build Template : Generic Interiors | Build Template |
+| de_interiors1   | x-+ Build Template : Interior, Wall    | Build Template |
+| _saddlebag_area | x-+ SADDLEBAG_AREA                     |                |
+|                 |                         |                |
 | de_tutorial01   | Animals                 | Tutorial / Development |
 | de_tutorial02   | Dead and Wild Magic     | Tutorial / Development |
 | de_tutorial03   | Enchanting              | Tutorial / Development |
