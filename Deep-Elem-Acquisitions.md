@@ -11,7 +11,7 @@
 | area503sparky   | x-+ 503 Merchant        | Sparky Spawner |
 | area504sparky   | x-+ 504 Defender        | Sparky Spawner |
 | area505sparky   | x-+ 505 Hostile         | Sparky Spawner |
-
+|                 |                         |                |
 | de_template50   | Inn                     | Build Template |
 | de_template51   | Mining Camp             | Build Template |
 | de_template52   | Library                 | Build Template |
