@@ -4,7 +4,7 @@
 | de_custom_enc   | DMFI Custom Encounters            | DMFI Custom Encounters              |
 | de_noaccess     | +- No Access                      | DM & Builders only                  |
 | de_allegiance   | +)xx[::::> Fugue Plane <::::]xx(+ | Loss of awareness of one's identity |
-
+|                 |                         |                |
 | area500sparky   | x-+ 500 Commoner        | Sparky Spawner |
 | area501sparky   | x-+ 501 Herbivore       | Sparky Spawner |
 | area502sparky   | x-+ 502 Carnivore       | Sparky Spawner |
