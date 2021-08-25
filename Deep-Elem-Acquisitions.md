@@ -1,23 +1,17 @@
 ### Miscellaneous Systems and Build Templates
 | ResRef | Name | Description |
 | - | - |:-:|
-| de_custom_enc   | DMFI Custom Encounters  | DMFI Custom Encounters |
-| de_allegiance   | Fugue Plane             | Loss of awareness of one's identity |
-| de_noaccess     | No Access               | DM & Builders only |
-| area500sparky   | Commoner                | Sparky Spawner |
-| area501sparky   | Herbivore               | Sparky Spawner |
-| area502sparky   | Carnivore               | Sparky Spawner |
-| area503sparky   | Merchant                | Sparky Spawner |
-| area504sparky   | Defender                | Sparky Spawner |
-| area505sparky   | Hostile                 | Sparky Spawner |
-| de_template01   | [CEP] Rural             | Build Template |
-| de_template02   | [CEP] Exterior, City    | Build Template |
-| de_template03   | [CEP] Interior, Wall    | Build Template |
-| de_template04   | [CEP] Interior, Tower   | Build Template |
-| de_template05   | [CEP] Interior, City    | Build Template |
-| de_template06   | [CEP] Interior, Castle  | Build Template |
-| de_template07   | [CEP] Mines and Caverns | Build Template |
-| de_template08   | [CEP] Swamp             | Build Template |
+| de_custom_enc   | DMFI Custom Encounters            | DMFI Custom Encounters              |
+| de_noaccess     | +- No Access                      | DM & Builders only                  |
+| de_allegiance   | +)xx[::::> Fugue Plane <::::]xx(+ | Loss of awareness of one's identity |
+
+| area500sparky   | x-+ 500 Commoner        | Sparky Spawner |
+| area501sparky   | x-+ 501 Herbivore       | Sparky Spawner |
+| area502sparky   | x-+ 502 Carnivore       | Sparky Spawner |
+| area503sparky   | x-+ 503 Merchant        | Sparky Spawner |
+| area504sparky   | x-+ 504 Defender        | Sparky Spawner |
+| area505sparky   | x-+ 505 Hostile         | Sparky Spawner |
+
 | de_template50   | Inn                     | Build Template |
 | de_template51   | Mining Camp             | Build Template |
 | de_template52   | Library                 | Build Template |
