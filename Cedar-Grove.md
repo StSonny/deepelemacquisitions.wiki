@@ -2,38 +2,30 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p14p00  | Cedar Grove | |
-
-
-| p11p14n01  | Cedar Grove Mine | |
-| p11p12p00  | Cedar Grove, Cox Farm | |
-| p10p11p00  | Cedar Grove, Collins Farm | |
-
-| | | |
-| p11p14p00  |Cedar Grove | |
-| p11p14p00 Cedar Grove Interior(s) | |
-| p02p02p00b | Cedar Grove Tavern | |
-| p02p02p00c | Cedar Grove Livery | |
-| p02p02p00d | Cedar Grove Warehouse | |
+| p11p14p00a | Cedar Grove Interior(s) | |
+| p11p14p00b | Cedar Grove Tavern | |
+| p11p14p00c | Cedar Grove Livery | |
+| p11p14p00d | Cedar Grove Warehouse | |
+| p11p14n00  | Cedar Grove Mine | |
 ***
 ### Cedar Grove Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p02p02n00  | Cedar Grove Mine | |
-| p02p02n01  | Cedar Grove Mine Level 1 | |
-| p02p02n02  | Cedar Grove Mine Level 2 | |
-| p02p02n03  | Cedar Grove Mine Level 3 | |
-| p02p02n04  | Cedar Grove Mine Level 4 | |
+| p11p14n01  | Cedar Grove Mine Level 1 | |
+| p11p14n02  | Cedar Grove Mine Level 2 | |
+| p11p14n03  | Cedar Grove Mine Level 3 | |
+| p11p14n04  | Cedar Grove Mine Level 4 | |
 ***
-### Baldwin Farm
+### Cox Farm
 | ResRef | Name | Description |
 | - | - |:-:|
-| p05p02p00  | Cedar Grove, Baldwin Farm | |
-| p05p02p00a | Cedar Grove, Baldwin Farm House | |
-| p05p02n00  | Cedar Grove, Baldwin Mine | |
+| p11p12p00  | Cedar Grove, Cox Farm | |
+| p11p12p00a | Cedar Grove, Cox Farm House | |
+| p11p12n00  | Cedar Grove, Cox Mine | |
 ***
-### Bevins Farm
+### Collins Farm
 | ResRef | Name | Description |
 | - | - |:-:|
-| p03p02p00  | Cedar Grove, Bevins Farm | |
-| p03p02p00a  | Cedar Grove, Bevins Farm House | |
-| p03p02n00  | Cedar Grove, Bevins Mine | |
+| p10p11p00  | Cedar Grove, Collins Farm | |
+| p10p11p00a | Cedar Grove, Collins Farm House | |
+| p10p11n00  | Cedar Grove, Collins Mine | |
