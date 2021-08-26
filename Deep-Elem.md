@@ -6,6 +6,7 @@
 ### [Dock Ward](Dock-Ward)
 ### [Sea Ward](Sea-Ward)
 ### [Trade Ward](Trade-Ward)
+### [Timeless Tower](Timeless-Tower)
 
 ### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
