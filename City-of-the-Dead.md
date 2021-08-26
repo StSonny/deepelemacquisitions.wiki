@@ -5,10 +5,19 @@
 | p15p06p00  | Deep Elem, City of the Dead East | |
 | p15p06n00  | Deep Elem, City of the Dead East Catacombs | |
 
+### City of the Dead East Catacombs
+| ResRef | Name | Description |
+| - | - |:-:|
+| p15p06n01  | City of the Dead East Catacombs Level1 | |
+| p15p06n02  | City of the Dead East Catacombs Level2 | |
+| p15p06n03  | City of the Dead East Catacombs Level3 | |
+| p15p06n04  | City of the Dead East Catacombs Level4 | |
 
-### Big Creek Mine
+
+### City of the Dead West Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
 | p13p06n01  | City of the Dead West Catacombs Level1 | |
 | p13p06n02  | City of the Dead West Catacombs Level2 | |
-
+| p13p06n03  | City of the Dead West Catacombs Level3 | |
+| p13p06n04  | City of the Dead West Catacombs Level4 | |
