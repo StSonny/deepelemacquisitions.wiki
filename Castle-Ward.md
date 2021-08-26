@@ -24,9 +24,7 @@
 | p14p04n02  | Castle Catacombs Level2 | |
 | p14p04n03  | Castle Catacombs Level3 | |
 | p14p04n04  | Castle Catacombs Level4 | |
-
 ***
-
 ### Castle Mine
 | ResRef | Name | Description |
 | - | - |:-:|
