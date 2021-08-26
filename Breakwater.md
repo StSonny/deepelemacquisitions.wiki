@@ -29,21 +29,10 @@
 | p28p09p00  | Breakwater, Boone's Farm | |
 | p28p09p00a | Breakwater, Boone's Farm House | |
 | p28p09n00  | Breakwater, Boone's Mine | |
-
-
-### Breakwater Mine
-| ResRef | Name | Description |
-| - | - |:-:|
-| p30p09n01  | Breakwater Mine | |
-| p27p08n01  | Breakwater Mine | |
-| p28p05n01  | Breakwater Mine | |
-| p28p06n01  | Breakwater Mine | |
-| p28p09n01  | Breakwater Mine | |
-| p29p07n01  | Breakwater Mine | |
-
+***
 ### Breakwater Swamp
 | ResRef | Name | Description |
 | - | - |:-:|
-| p28p05p00  | Breakwater Forest | |
-| p29p07p00  | Breakwater Forest | |
 | p30p06p00  | Breakwater Swamp | |
+| p28p05p00  | Breakwater, Forest Swamp | |
+| p29p07p00  | Breakwater, Forest Bog | |
