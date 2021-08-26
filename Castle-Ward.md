@@ -10,6 +10,8 @@
 | p15p04p00  | Castle Ward East | |
 | p15p04p00a | Castle Ward East Interior(s) | |
 
+***
+
 ### Castle Ward Underground
 | ResRef | Name | Description |
 | - | - |:-:|
@@ -17,13 +19,8 @@
 | p12p04n01  | Castle Ward West Underground | |
 | p15p04n01  | Castle Ward East Underground  | |
 
-### Castle Ward Mine
-| ResRef | Name | Description |
-| - | - |:-:|
-| p14p04n01a  | Castle Mine Level1 | |
-| p14p04n02a  | Castle Mine Level2 | |
-| p14p04n03a  | Castle Mine Level3 | |
-| p14p04n04a  | Castle Mine Level4 | |
+
+***
 
 ### Castle Catacombs
 | ResRef | Name | Description |
@@ -33,3 +30,12 @@
 | p14p04n03  | Castle Catacombs Level3 | |
 | p14p04n04  | Castle Catacombs Level4 | |
 
+***
+
+### Castle Mine
+| ResRef | Name | Description |
+| - | - |:-:|
+| p14p04n01a  | Castle Mine Level1 | |
+| p14p04n02a  | Castle Mine Level2 | |
+| p14p04n03a  | Castle Mine Level3 | |
+| p14p04n04a  | Castle Mine Level4 | |
