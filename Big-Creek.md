@@ -6,20 +6,20 @@
 | p02p02p00b | Big Creek Tavern | |
 | p02p02p00c | Big Creek Livery | |
 | p02p02p00d | Big Creek Warehouse | |
-| p03p02p00  | Big Creek, Bevins Farm | |
-| p05p02p00  | Big Creek, Baldwin Farm | |
 ***
 ### Big Creek Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02n00  | Big Creek Mine | |
 ***
-### Bevins Mine
+### Bevins Farm
 | ResRef | Name | Description |
 | - | - |:-:|
+| p03p02p00  | Big Creek, Bevins Farm | |
 | p03p02n00  | Big Creek, Bevins Mine | |
 ***
-### Baldwin Mine
+### Baldwin Farm
 | ResRef | Name | Description |
 | - | - |:-:|
+| p05p02p00  | Big Creek, Baldwin Farm | |
 | p05p02n00 | Big Creek, Baldwin Mine | |
