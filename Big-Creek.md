@@ -6,11 +6,11 @@
 | p02p02p00b | Big Creek Tavern | |
 | p02p02p00c | Big Creek Livery | |
 | p02p02p00d | Big Creek Warehouse | |
+| p02p02n00  | Big Creek Mine | |
 ***
 ### Big Creek Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p02p02n00  | Big Creek Mine | |
 | p02p02n01  | Big Creek Mine Level 1 | |
 | p02p02n02  | Big Creek Mine Level 2 | |
 | p02p02n03  | Big Creek Mine Level 3 | |
