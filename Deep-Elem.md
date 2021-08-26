@@ -11,6 +11,9 @@
 ### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
 | - | - |:-:|
+| p08p02p00  | Stables                | |
+| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
 | p11p05p00  | Deep Elem, High Road West | |
 | p17p05p00  | Deep Elem, High Road East | |
 | p21p05p00  | Deep Elem, High Road Bridge | |
