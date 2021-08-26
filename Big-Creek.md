@@ -11,15 +11,19 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02n00  | Big Creek Mine | |
+| p02p02n01  | Big Creek Mine Level 1 | |
+| p02p02n02  | Big Creek Mine Level 2 | |
 ***
 ### Baldwin Farm
 | ResRef | Name | Description |
 | - | - |:-:|
 | p05p02p00  | Big Creek, Baldwin Farm | |
-| p05p02n00 | Big Creek, Baldwin Mine | |
+| p05p02p00a | Big Creek, Baldwin Farm House | |
+| p05p02n00  | Big Creek, Baldwin Mine | |
 ***
 ### Bevins Farm
 | ResRef | Name | Description |
 | - | - |:-:|
 | p03p02p00  | Big Creek, Bevins Farm | |
+| p03p02p00a  | Big Creek, Bevins Farm House | |
 | p03p02n00  | Big Creek, Bevins Mine | |
