@@ -7,7 +7,7 @@
 ### [Sea Ward](Sea-Ward)
 ### [Trade Ward](Trade-Ward)
 
-### Misc Deep Elem Roads & Connection(s)
+### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p05p00  | Deep Elem, High Road West | |
