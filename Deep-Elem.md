@@ -16,7 +16,7 @@
 | p17p05n01  | High Road East Underground | |
 | p21p05p00  | High Road Bridge | |
 | p21p05n01  | High Road Bridge Underground | |
-| p22p05p00  | East Gate | To Breakwater |
+| p22p05p00  | East Gate | |
 | p22p05n01  | East Gate Underground | |
 | p23p05p00  | Road to Breakwater | |
 | p10p06p00  | Road to Cedar Grove | |
