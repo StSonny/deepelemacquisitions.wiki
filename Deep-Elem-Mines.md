@@ -1,13 +1,9 @@
 ![Deep Elem Mines](https://lh3.googleusercontent.com/pw/ACtC-3csxnAhErMYLu6u8ex77mtUElLNSbJ4ZmdzujIlYpIcD1vpPLE7-1BVPngu7z5foRiX8CBgRZ7Bn_VZXw5uxeyMIiK9CAvWZve9bLtzBUMtW2-mYMA4KDoL9C1A1y66du1BBERgSDd8MwYtavgAZ1O6=w1179-h506-no?authuser=0)
-
 ***
-
 | ResRef | Name | Description |
 | - | - |:-:|
 | p09p02p00a       | Kings Rest Tavern      | Start |
-|  |  |  |
-|  |  |  |
-
+***
 ### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
 Debug, Development, Meeting & Tutorial 
 ***
