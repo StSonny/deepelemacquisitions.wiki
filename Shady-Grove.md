@@ -9,7 +9,35 @@
 ### Shady Grove Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p19p14n01  | Shady Grove Mine | |
 | p18p11n01  | Shady Grove Mine | |
 | p19p12n01  | Shady Grove Mine | |
 | p20p13n01  | Shady Grove Mine | |
+| | | |
+| p19p14p00  | Shady Grove | |
+| p19p14p00a | Shady Grove Interior(s) | |
+| p09p04n00  | Shady Grove Underground | |
+***
+### Shady Grove Mine
+| ResRef | Name | Description |
+| - | - |:-:|
+| p09p04n01  | Shady Grove Mine Level1 | |
+| p09p04n02  | Shady Grove Mine Level2 | |
+| p09p04n03  | Shady Grove Mine Level3 | |
+| p09p04n04  | Shady Grove Mine Level4 | |
+***
+### Shady Grove Catacombs
+| ResRef | Name | Description |
+| - | - |:-:|
+| p09p04n01a | Shady Grove Catacombs Level1 | |
+| p09p04n02a | Shady Grove Catacombs Level2 | |
+| p09p04n03a | Shady Grove Catacombs Level3 | |
+| p09p04n04a | Shady Grove Catacombs Level4 | |
+***
+### Timeless Tower Labyrinth
+| ResRef | Name | Description |
+| - | - |:-:|
+| p09p04n01b | Shady Grove Labyrinth Level 1 | |
+| p09p04n02b | Shady Grove Labyrinth Level 2 | |
+| p09p04n03b | Shady Grove Labyrinth Level 3 | |
+| p09p04n04b | Shady Grove Labyrinth Level 4 | |
+
