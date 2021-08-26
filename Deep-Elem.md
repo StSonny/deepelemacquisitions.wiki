@@ -11,17 +11,22 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p05p00  | Deep Elem, High Road West | |
-| p11p05n01  | Deep Elem, High Road West Underground | |
 | p17p05p00  | Deep Elem, High Road East | |
-| p17p05n01  | Deep Elem, High Road East Underground | |
 | p21p05p00  | Deep Elem, High Road Bridge | |
-| p21p05n01  | Deep Elem, High Road Bridge Underground | |
 | p22p05p00  | Deep Elem, East Gate | |
-| p22p05n01  | Deep Elem, East Gate Underground | |
 | p23p05p00  | Road to Breakwater | |
 | p10p06p00  | Road to Cedar Grove | |
-| p10p06n01  | Road to Cedar Grove Underground | |
 | p09p05p00  | Road to Red Bone | |
-| p09p05n01  | Road to Red Bone Underground | |
 | p18p06p00  | Road to Shady Grove | |
+
+### Misc Deep Elem Underground 
+| ResRef | Name | Description |
+| - | - |:-:|
+| p11p05n01  | Deep Elem, High Road West Underground | |
+| p17p05n01  | Deep Elem, High Road East Underground | |
+| p21p05n01  | Deep Elem, High Road Bridge Underground | |
+| p22p05n01  | Deep Elem, East Gate Underground | |
+| p10p06n01  | Road to Cedar Grove Underground | |
+| p09p05n01  | Road to Red Bone Underground | |
 | p18p06n01  | Road to Shady Grove Underground | |
+
