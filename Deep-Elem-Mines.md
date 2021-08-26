@@ -2,7 +2,8 @@
 ***
 | ResRef | Name | Description |
 | - | - |:-:|
-| p09p02p00a       | Kings Rest Tavern      | Start |
+| p09p02p00a       | Kings Rest Tavern      | Start, The Kings Rest offers guests an unusual luxury; they can "score while you snooze" by putting down an investment in gamblers still on the floor and collecting a percentage of those players' winning. It's also a good hotel overall to boot.
+ |
 ***
 ### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
 Debug, Development, Meeting & Tutorial 
