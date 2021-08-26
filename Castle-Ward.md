@@ -9,19 +9,14 @@
 | p12p04p00a | Castle Ward West Interior(s) | |
 | p15p04p00  | Castle Ward East | |
 | p15p04p00a | Castle Ward East Interior(s) | |
-
 ***
-
 ### Castle Ward Underground
 | ResRef | Name | Description |
 | - | - |:-:|
 | p14p04n00  | Castle Underground | |
 | p12p04n01  | Castle Ward West Underground | |
 | p15p04n01  | Castle Ward East Underground  | |
-
-
 ***
-
 ### Castle Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
