@@ -12,14 +12,14 @@
 | - | - |:-:|
 | p02p02n00  | Big Creek Mine | |
 ***
-### Bevins Farm
-| ResRef | Name | Description |
-| - | - |:-:|
-| p03p02p00  | Big Creek, Bevins Farm | |
-| p03p02n00  | Big Creek, Bevins Mine | |
-***
 ### Baldwin Farm
 | ResRef | Name | Description |
 | - | - |:-:|
 | p05p02p00  | Big Creek, Baldwin Farm | |
 | p05p02n00 | Big Creek, Baldwin Mine | |
+***
+### Bevins Farm
+| ResRef | Name | Description |
+| - | - |:-:|
+| p03p02p00  | Big Creek, Bevins Farm | |
+| p03p02n00  | Big Creek, Bevins Mine | |
