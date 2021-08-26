@@ -3,6 +3,9 @@
 | - | - |:-:|
 | alleyslink_pw_ba | alleyslink_pw_base_v2  | Alleyslink's PW Base v2.0: CEP Area Zero |
 |  |  |  |
+| p08p02p00        | Stables                | |
+| p08p02p00a       | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p08p02p00b       | Deep Elem Oubliette    | Jail/Dungeon |
 |  |  |  |
 | de_custom_enc    | DMFI Custom Encounters            | DMFI Custom Encounters |
 | de_noaccess      | +- No Access                      | DM & Builders only |
