@@ -34,14 +34,14 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p06p00  | Breakwater Swamp | |
-| p30p06n00  | Breakwater Swamp Ruins | |
+| p30p06n00  | Breakwater Swamp Labyrinth | |
 | p29p07p00  | Breakwater, Forest Bog | |
 | p28p05p00  | Breakwater, Forest Swamp | |
 ***
-### Breakwater Swamp Ruins
+### Breakwater Swamp Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
-| p30p09n01  | Breakwater Swamp Level 1 | |
-| p30p09n02  | Breakwater Swamp Level 2 | |
-| p30p09n03  | Breakwater Swamp Level 3 | |
-| p30p09n04  | Breakwater Swamp Level 4 | |
+| p30p09n01  | Breakwater Labyrinth Level 1 | |
+| p30p09n02  | Breakwater Labyrinth Level 2 | |
+| p30p09n03  | Breakwater Labyrinth Level 3 | |
+| p30p09n04  | Breakwater Labyrinth Level 4 | |
