@@ -13,6 +13,8 @@
 | p02p02n00  | Big Creek Mine | |
 | p02p02n01  | Big Creek Mine Level 1 | |
 | p02p02n02  | Big Creek Mine Level 2 | |
+| p02p02n03  | Big Creek Mine Level 3 | |
+| p02p02n04  | Big Creek Mine Level 4 | |
 ***
 ### Baldwin Farm
 | ResRef | Name | Description |
