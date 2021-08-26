@@ -12,6 +12,14 @@
 ### Big Creek Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p02p02n01  | Big Creek Mine | |
-| p03p02n01  | Big Creek, Bevins Mine | |
-| p05p02n01  | Big Creek, Baldwin Mine | |
+| p02p02n00  | Big Creek Mine | |
+***
+### Bevins Mine
+| ResRef | Name | Description |
+| - | - |:-:|
+| p03p02n00  | Big Creek, Bevins Mine | |
+***
+### Baldwin Mine
+| ResRef | Name | Description |
+| - | - |:-:|
+| p05p02n00 | Big Creek, Baldwin Mine | |
