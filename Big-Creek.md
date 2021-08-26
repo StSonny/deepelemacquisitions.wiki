@@ -2,8 +2,10 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02p00  | Big Creek | |
-| p02p02p00  | Big Creek Tavern | |
-| p02p02p00  | Big Creek Interior(s) | |
+| p02p02p00a | Big Creek Interior(s) | |
+| p02p02p00b | Big Creek Tavern | |
+| p02p02p00c | Big Creek Livery | |
+| p02p02p00d | Big Creek Warehouse | |
 | p03p02p00  | Big Creek, Bevins Farm | |
 | p05p02p00  | Big Creek, Baldwin Farm | |
 
