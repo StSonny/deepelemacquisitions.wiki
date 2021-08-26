@@ -9,9 +9,6 @@
 | p09p02n01        | Kings Rest Underground | |
 |  |  |  |
 |  |  |  |
-| p08p02p00        | Stables                | |
-| p08p02p00a       | Deep Elem Acquisitions | Meeting & Tutorial access |
-| p08p02p00b       | Deep Elem Oubliette    | Jail/Dungeon |
 
 ### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
 Debug, Development, Meeting & Tutorial 
