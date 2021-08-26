@@ -1,5 +1,14 @@
 ![Deep Elem Mines](https://lh3.googleusercontent.com/pw/ACtC-3csxnAhErMYLu6u8ex77mtUElLNSbJ4ZmdzujIlYpIcD1vpPLE7-1BVPngu7z5foRiX8CBgRZ7Bn_VZXw5uxeyMIiK9CAvWZve9bLtzBUMtW2-mYMA4KDoL9C1A1y66du1BBERgSDd8MwYtavgAZ1O6=w1179-h506-no?authuser=0)
 
+| p09p02p00a       | Kings Rest Tavern      | Start |
+| p09p02p00        | Kings Rest | |
+| p09p02n01        | Kings Rest Underground | |
+|  |  |  |
+|  |  |  |
+| p08p02p00        | Stables                | |
+| p08p02p00a       | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p08p02p00b       | Deep Elem Oubliette    | Jail/Dungeon |
+
 ### Underground
 ![Deep Elem Underground](https://lh3.googleusercontent.com/1lo_UZEBcb0deOBRMP4Q0ajNj2Wgm9QHO7XJBZ6BjTZnJZUxRXQKbY9SFcLcwgY7K31XvjIiIeQm32xqDkrr0Fq8rkKX6VQEbhrXTFuskcUMt6XkF-NHrzssODUM1eL1TBZ9nDYl_3btiuoc_8YcDdtv3Ltp_L_j9ize93ZZ6GX6UZYFx3zRRsX438uwdn1_LhSo129yhsQayvuTkiRQ-m0asOYAwHGDG91uWgkzZPpsP9U6EaeVes2QouDa59H1ZVJ3aWw8bdSoVLnUKZ68nsXHXmyyz5MpShfdeVkEsTNm8Pjg91KsNjmISU9EVq3GjoL1oqVYZ_NYrC3jnKXW606Mt4PRHp4ZLNpzFse7gyRl6dwLrKcJfQhrQu_JtwzzaRtKuO4k2p_kiEJKJqOyk4wq9Izd7OcYx6wOMkBN8-kDDhcKJGcwQCq5bAZVk0tbquJf9qhDXAXzUfaM45-8jB51R_232aFIsFloOMB-eMDFh2lpTFo-oDk4NBZaEzkaD_k-2pnpaiQX4R-cZvYBvHQ5ZksBsY99VCyAJFkD8QoT1yuRsZDOIu89_rpRjztAYrXAyIX3dY4iiMDjLVLHrRTBMksCfgBHFqE0W8SHXNSjtzHTYRkA8HLVOSnmLqrIQN5UdvAV4fHWMRsNgk_CWBy6QHtYnGukD8npvbvsFz_xhKrODeCslHUxCYne73TehHApx0YRrKeo9l1ZsVXn2et_1LGhxOTA7jAtHTpPV4thh8nV_ib0jw=w1181-h505-no)
 
