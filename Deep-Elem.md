@@ -10,14 +10,14 @@
 ### Connections & Misc
 | ResRef | Name | Description |
 | - | - |:-:|
-| p11p05p00  | High Road West | |
-| p11p05n01  | High Road West Underground | |
-| p17p05p00  | High Road East | |
-| p17p05n01  | High Road East Underground | |
-| p21p05p00  | High Road Bridge | |
-| p21p05n01  | High Road Bridge Underground | |
-| p22p05p00  | East Gate | |
-| p22p05n01  | East Gate Underground | |
+| p11p05p00  | Deep Elem, High Road West | |
+| p11p05n01  | Deep Elem, High Road West Underground | |
+| p17p05p00  | Deep Elem, High Road East | |
+| p17p05n01  | Deep Elem, High Road East Underground | |
+| p21p05p00  | Deep Elem, High Road Bridge | |
+| p21p05n01  | Deep Elem, High Road Bridge Underground | |
+| p22p05p00  | Deep Elem, East Gate | |
+| p22p05n01  | Deep Elem, East Gate Underground | |
 | p23p05p00  | Road to Breakwater | |
 | p10p06p00  | Road to Cedar Grove | |
 | p10p06n01  | Road to Cedar Grove Underground | |
