@@ -2,10 +2,6 @@
 | - | - |:-:|
 | p14p04p00  | Timeless Tower | |
 | p14p04p00a | Timeless Tower Interior(s) | |
-***
-### Timeless Tower Underground
-| ResRef | Name | Description |
-| - | - |:-:|
 | p14p04n00  | Timeless Tower Underground | |
 ***
 ### Timeless Tower Mine
