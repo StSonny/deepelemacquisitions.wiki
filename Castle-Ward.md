@@ -17,18 +17,26 @@
 | p12p04n01  | Castle Ward West Underground | |
 | p15p04n01  | Castle Ward East Underground  | |
 ***
-### Castle Catacombs
-| ResRef | Name | Description |
-| - | - |:-:|
-| p14p04n01  | Castle Catacombs Level1 | |
-| p14p04n02  | Castle Catacombs Level2 | |
-| p14p04n03  | Castle Catacombs Level3 | |
-| p14p04n04  | Castle Catacombs Level4 | |
-***
 ### Castle Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p14p04n01a  | Castle Mine Level1 | |
-| p14p04n02a  | Castle Mine Level2 | |
-| p14p04n03a  | Castle Mine Level3 | |
-| p14p04n04a  | Castle Mine Level4 | |
+| p14p04n01  | Castle Mine Level1 | |
+| p14p04n02  | Castle Mine Level2 | |
+| p14p04n03  | Castle Mine Level3 | |
+| p14p04n04  | Castle Mine Level4 | |
+***
+### Castle Catacombs
+| ResRef | Name | Description |
+| - | - |:-:|
+| p14p04n01a | Castle Catacombs Level1 | |
+| p14p04n02a | Castle Catacombs Level2 | |
+| p14p04n03a | Castle Catacombs Level3 | |
+| p14p04n04a | Castle Catacombs Level4 | |
+***
+### Castle Labyrinth
+| ResRef | Name | Description |
+| - | - |:-:|
+| p14p04n01b | Castle Labyrinth Level 1 | |
+| p14p04n02b | Castle Labyrinth Level 2 | |
+| p14p04n03b | Castle Labyrinth Level 3 | |
+| p14p04n04b | Castle Labyrinth Level 4 | |
