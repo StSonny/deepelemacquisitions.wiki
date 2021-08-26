@@ -11,8 +11,9 @@
 ### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
 | - | - |:-:|
-| p08p02p00  | Stables                | |
-| p08p02p00a | Deep Elem Acquisitions | Meeting & Tutorial access |
+| p09p02p00  | Deep Elem, Kings Rest | |
+| p08p02p00  | Deep Elem, Stables | |
+| p08p02p00a | Deep Elem Acquisitions | |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
 | p11p05p00  | Deep Elem, High Road West | |
 | p17p05p00  | Deep Elem, High Road East | |
@@ -30,6 +31,7 @@
 | p17p05n01  | Deep Elem, High Road East Underground | |
 | p21p05n01  | Deep Elem, High Road Bridge Underground | |
 | p22p05n01  | Deep Elem, East Gate Underground | |
+| p09p02n01  | Deep Elem, Kings Rest Underground | |
 | p10p06n01  | Road to Cedar Grove Underground | |
 | p09p05n01  | Road to Red Bone Underground | |
 | p18p06n01  | Road to Shady Grove Underground | |
