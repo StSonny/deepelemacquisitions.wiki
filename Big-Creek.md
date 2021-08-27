@@ -7,7 +7,7 @@
 | p02p02p00b | Big Creek Tavern | |
 | p02p02p00c | Big Creek Livery | |
 | p02p02p00d | Big Creek Warehouse | |
-| p02p02n00  | Big Creek Mine | |
+| p02p02n00  | Big Creek substructure | |
 ***
 ### Big Creek Mine
 | ResRef | Name | Description |
