@@ -9,5 +9,3 @@
 | p08p02p00  | Deep Elem, Stables | |
 | p08p02p00a | Deep Elem Acquisitions | |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
-| p21p05p00  | Deep Elem, High Road Bridge | |
-| p22p05p00  | Deep Elem, East Gate | |
