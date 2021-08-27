@@ -1,23 +1,25 @@
 | ResRef | Name | Description |
 | - | - |:-:|
-| p19p05p00  | Trade Ward | |
-| p19p05p00a | Trade Ward Interior(s) | |
-| p19p05p00b | Trade Ward Tavern | |
-| p19p05p00c | Trade Ward Livery | |
-| p19p05p00d | Trade Ward Warehouse | |
-| p19p05n00  | Trade Ward substructure | |
+| p19p05p00  | Deep Elem, Trade Ward | |
+| p19p05p00a | Deep Elem, Trade Ward Interior(s) | |
+| p19p05p00b | Deep Elem, Trade Ward Tavern | |
+| p19p05p00c | Deep Elem, Trade Ward Livery | |
+| p19p05p00d | Deep Elem, Trade Ward Warehouse | |
+| p19p05n00  | Deep Elem, Trade Ward substructure | |
+| p21p05p00  | Deep Elem, High Road Bridge | |
+| p19p05n00  | Deep Elem, High Road Bridge substructure | |
 ***
-### Trade Ward Mines
+###  Mines
 | ResRef | Name | Description |
 | - | - |:-:|
-| p19p05n01  | Trade Ward Mines Level 1 | |
+| p19p05n01  | Deep Elem, Trade Ward Mines Level 1 | |
 ***
 ### Trade Ward Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
-| p19p05n01a | Trade Ward Catacombs Level 1 | |
+| p19p05n01a | Deep Elem, Trade Ward Catacombs Level 1 | |
 ***
 ### Trade Ward Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
-| p19p05n01b | Trade Ward Labyrinth Level 1 | |
+| p19p05n01b | Deep Elem, Trade Ward Labyrinth Level 1 | |
