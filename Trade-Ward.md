@@ -8,6 +8,10 @@
 | p19p05n00  | Deep Elem, Trade Ward substructure | |
 | p21p05p00  | Deep Elem, High Road Bridge | |
 | p19p05n00  | Deep Elem, High Road Bridge substructure | |
+| p22p05p00  | Deep Elem, East Gate | |
+| p22p05n00  | Deep Elem, East Gate substructure  | |
+| p18p06p00  | Road to Shady Grove | |
+| p18p06n00  | Road to Shady Grove substructure | |
 ***
 ### Mines
 | ResRef | Name | Description |
