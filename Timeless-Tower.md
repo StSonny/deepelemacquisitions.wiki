@@ -1,6 +1,6 @@
 | ResRef | Name | Description |
 | - | - |:-:|
-| p09p04p00  | Timeless Tower | Comfortable. Palrei Gardens was once a powerful wizard's personal pocket-dimension. Walking through the front doors, guests find themselves in a breezy meadow under a twilight sky, and each 'room' is a gazebo (curtained for privacy). The wizard is still around somewhere. |
+| p09p04p00  | Timeless Tower | Timeless Tower was once a powerful wizard's personal pocket-dimension. Walking through the front doors, guests find themselves in a breezy meadow under a twilight sky, and each 'room' is a gazebo (curtained for privacy). The wizard is still around somewhere. |
 | p09p04p00a | Timeless Tower Interior(s) | |
 | p09p04n00  | Timeless Tower Underground | |
 ***
