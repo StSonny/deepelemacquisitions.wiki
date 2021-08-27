@@ -1,4 +1,3 @@
-### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
 | - | - |:-:|
 | p09p02p00  | Deep Elem, Kings Rest | |
