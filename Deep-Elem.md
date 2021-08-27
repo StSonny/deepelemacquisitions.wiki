@@ -7,6 +7,9 @@
 ### [Sea Ward](Sea-Ward)
 ### [Trade Ward](Trade-Ward)
 ### [Timeless Tower](Timeless-Tower)
+### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
+Debug, Development, Meeting & Tutorial 
+***
 
 ### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
