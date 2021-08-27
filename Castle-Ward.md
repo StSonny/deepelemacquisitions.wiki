@@ -9,7 +9,6 @@
 | p12p04p00a | Castle Ward West Interior(s) | |
 | p15p04p00  | Castle Ward East | |
 | p15p04p00a | Castle Ward East Interior(s) | |
-***
 ### substructure 
 | ResRef | Name | Description |
 | - | - |:-:|
