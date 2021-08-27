@@ -1,11 +1,5 @@
 ![Deep Elem Mines](https://lh3.googleusercontent.com/pw/ACtC-3csxnAhErMYLu6u8ex77mtUElLNSbJ4ZmdzujIlYpIcD1vpPLE7-1BVPngu7z5foRiX8CBgRZ7Bn_VZXw5uxeyMIiK9CAvWZve9bLtzBUMtW2-mYMA4KDoL9C1A1y66du1BBERgSDd8MwYtavgAZ1O6=w1179-h506-no?authuser=0)
 ***
-| ResRef | Name | Description |
-| - | - |:-:|
-| p09p02p00a       | Kings Rest Tavern      | Start |
-| | | Captain Steadin was the last survivor of his regiment. He built a lean-to and decided he'd head home once his wounds healed. But over time, the wound never healed and the lean-to expanded to a ramshackle scrap-mansion. Now grey-bearded and peg-legged, Cpt. Steadin (ret.) runs the tavern with an iron fist- the dragon that took his real one is still out there.
- |
-***
 ### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
 Debug, Development, Meeting & Tutorial 
 ***
