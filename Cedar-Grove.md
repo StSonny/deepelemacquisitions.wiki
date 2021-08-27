@@ -8,7 +8,7 @@
 | p11p14p00d | Cedar Grove Warehouse | |
 | p11p14n00  | Cedar Grove Mine | |
 ***
-### Cedar Grove Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p14n01  | Cedar Grove Mine Level 1 | |
