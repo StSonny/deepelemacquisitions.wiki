@@ -8,6 +8,8 @@
 | p30p09p00c | Breakwater Livery | |
 | p30p09p00d | Breakwater Warehouse | |
 | p30p09n00  | Breakwater Mine | |
+| p23p05p00  | Road to Breakwater | |
+| p23p05n00  | Road to Breakwater substructure | |
 ***
 ### Breakwater Mine
 | ResRef | Name | Description |
