@@ -17,7 +17,7 @@
 | p12p04n00  | Castle Ward West substructure | |
 | p15p04n00  | Castle Ward East substructure | |
 ***
-### Castle Mine
+### Mines
 | ResRef | Name | Description |
 | - | - |:-:|
 | p14p04n01  | Castle Mine Level1 | |
@@ -25,7 +25,7 @@
 | p14p04n03  | Castle Mine Level3 | |
 | p14p04n04  | Castle Mine Level4 | |
 ***
-### Castle Catacombs
+### Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
 | p14p04n01a | Castle Catacombs Level1 | |
@@ -33,7 +33,7 @@
 | p14p04n03a | Castle Catacombs Level3 | |
 | p14p04n04a | Castle Catacombs Level4 | |
 ***
-### Castle Labyrinth
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p14p04n01b | Castle Labyrinth Level 1 | |
