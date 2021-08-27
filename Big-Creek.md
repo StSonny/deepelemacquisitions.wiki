@@ -3,27 +3,19 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02p00  | Big Creek | |
-| p02p02p00a | Big Creek Interior(s) | |
-| p02p02p00b | Big Creek Tavern | |
-| p02p02p00c | Big Creek Livery | |
-| p02p02p00d | Big Creek Warehouse | |
-| p02p02n00  | Big Creek substructure | |
+| p02p02p00a | Big Creek, Interior(s) | |
+| p02p02p00b | Big Creek, Tavern | |
+| p02p02p00c | Big Creek, Livery | |
+| p02p02p00d | Big Creek, Warehouse | |
+| p02p02n00  | Big Creek, substructure | |
 ***
-### Big Creek Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02n01  | Big Creek Mine Level 1 | |
 | p02p02n02  | Big Creek Mine Level 2 | |
 | p02p02n03  | Big Creek Mine Level 3 | |
 | p02p02n04  | Big Creek Mine Level 4 | |
-***
-### Big Creek Catacombs
-| ResRef | Name | Description |
-| - | - |:-:|
-| p02p02n01  | Big Creek Catacombs Level 1 | |
-| p02p02n02  | Big Creek Catacombs Level 2 | |
-| p02p02n03  | Big Creek Catacombs Level 3 | |
-| p02p02n04  | Big Creek Catacombs Level 4 | |
 ***
 ### Baldwin Farm
 | ResRef | Name | Description |
@@ -36,5 +28,5 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p03p02p00  | Big Creek, Bevins Farm | |
-| p03p02p00a  | Big Creek, Bevins Farm House | |
+| p03p02p00a | Big Creek, Bevins Farm House | |
 | p03p02n00  | Big Creek, Bevins Mine | |
