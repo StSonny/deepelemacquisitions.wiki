@@ -3,15 +3,15 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p09p00  | Breakwater | |
-| p30p09p00a | Breakwater Interior(s) | |
-| p30p09p00b | Breakwater Tavern | |
-| p30p09p00c | Breakwater Livery | |
-| p30p09p00d | Breakwater Warehouse | |
+| p30p09p00a | Breakwater, Interior(s) | |
+| p30p09p00b | Breakwater, Tavern | |
+| p30p09p00c | Breakwater, Livery | |
+| p30p09p00d | Breakwater, Warehouse | |
 | p30p09n00  | Breakwater substructure | |
 | p23p05p00  | Road to Breakwater | |
 | p23p05n00  | Road to Breakwater substructure | |
 ***
-### Breakwater Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p09n01  | Breakwater Mine Level 1 | |
