@@ -10,12 +10,12 @@
 | p15p04p00  | Castle Ward East | |
 | p15p04p00a | Castle Ward East Interior(s) | |
 ***
-### Castle Ward Underground
+### Castle Ward substructure 
 | ResRef | Name | Description |
 | - | - |:-:|
-| p14p04n00  | Castle Underground | |
-| p12p04n01  | Castle Ward West Underground | |
-| p15p04n01  | Castle Ward East Underground  | |
+| p14p04n00  | Castle substructure | |
+| p12p04n00  | Castle Ward West substructure | |
+| p15p04n00  | Castle Ward East substructure | |
 ***
 ### Castle Mine
 | ResRef | Name | Description |
