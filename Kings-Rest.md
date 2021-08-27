@@ -1,8 +1,10 @@
 ### Misc Deep Elem Road(s)/Connection(s)
 | ResRef | Name | Description |
 | - | - |:-:|
-| p09p02p00a       | Kings Rest Tavern      | Start |
 | p09p02p00  | Deep Elem, Kings Rest | |
+| | | |
+| p09p02p00a | Kings Rest Tavern      | Start |
+| | | |
 | p08p02p00  | Deep Elem, Stables | |
 | p08p02p00a | Deep Elem Acquisitions | |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
