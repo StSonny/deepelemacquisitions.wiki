@@ -6,8 +6,8 @@
 | p17p04p00c | Deep Elem, Dock Ward Livery | |
 | p17p04p00d | Deep Elem, Dock Ward Warehouse | |
 | p17p04n00  | Deep Elem, Dock Ward substructure | |
-| p17p05p00  | Deep Elem, Dock Elem, High Road East | |
-| p17p05n00  | Deep Elem, Dock Elem, High Road East substructure | |
+| p17p05p00  | Deep Elem, High Road East | |
+| p17p05n00  | Deep Elem, High Road East substructure | |
 
 ***
 ### Mines
