@@ -7,15 +7,15 @@
 | p12p02p00d | Colosseum Warehouse | |
 | p12p02n00  | Colosseum substructure | |
 ***
-### Colosseum Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p12p02n01  | Colosseum Mine Level 1 | |
 | p12p02n02  | Colosseum Mine Level 2 | |
 | p12p02n03  | Colosseum Mine Level 3 | |
 | p12p02n04  | Colosseum Mine Level 4 | |
-
-### Colosseum Labyrinth
+***
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p12p02n01a | Colosseum Labyrinth Level 1 | |
