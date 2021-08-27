@@ -19,20 +19,6 @@
 | p30p09n03  | Breakwater Mine Level 3 | |
 | p30p09n04  | Breakwater Mine Level 4 | |
 ***
-### Baker Farm
-| ResRef | Name | Description |
-| - | - |:-:|
-| p27p08p00  | Breakwater, Baker Farm | |
-| p27p08p00a | Breakwater, Baker Farm House | |
-| p27p08p00  | Breakwater, Baker Mine | |
-***
-### Boone's Farm
-| ResRef | Name | Description |
-| - | - |:-:|
-| p28p09p00  | Breakwater, Boone's Farm | |
-| p28p09p00a | Breakwater, Boone's Farm House | |
-| p28p09n00  | Breakwater, Boone's Mine | |
-***
 ### Swamp
 | ResRef | Name | Description |
 | - | - |:-:|
@@ -48,3 +34,17 @@
 | p30p09n02  | Breakwater Labyrinth Level 2 | |
 | p30p09n03  | Breakwater Labyrinth Level 3 | |
 | p30p09n04  | Breakwater Labyrinth Level 4 | |
+***
+### Baker Farm
+| ResRef | Name | Description |
+| - | - |:-:|
+| p27p08p00  | Breakwater, Baker Farm | |
+| p27p08p00a | Breakwater, Baker Farm House | |
+| p27p08p00  | Breakwater, Baker Mine | |
+***
+### Boone's Farm
+| ResRef | Name | Description |
+| - | - |:-:|
+| p28p09p00  | Breakwater, Boone's Farm | |
+| p28p09p00a | Breakwater, Boone's Farm House | |
+| p28p09n00  | Breakwater, Boone's Mine | |
