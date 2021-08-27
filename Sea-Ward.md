@@ -9,6 +9,10 @@
 | p11p05p00  | Deep Elem, High Road West | |
 | p11p04p00a | Deep Elem, High Road West Interior(s) | |
 | p11p05n00  | Deep Elem, High Road West substructure | |
+| p10p06p00  | Road to Cedar Grove | |
+| p10p06n00  | Road to Cedar Grove substructure | |
+| p09p05p00  | Road to Red Bone | |
+| p09p05n00  | Road to Red Bone substructure | |
 ***
 ### Mines
 | ResRef | Name | Description |
