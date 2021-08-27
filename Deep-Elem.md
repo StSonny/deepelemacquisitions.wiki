@@ -2,6 +2,7 @@
 ![](https://lh3.googleusercontent.com/WMao23TLIXiEnS52fSDUvhfqm-MTudYTXaClTPluSPDR0GINIXc3YEFWiKtEfUhcJVJzCvlRreIQ5a_avvwXGW3NjBaRB7j1Fj_-VRMDwcr83tV3_DkQdoRbD2Thq1XMBeRRnrMDID-4RoGqjVe03rk9NKnCalttYvfocykx1JTKVOQprPNznfAIfO4sAP6TjQeaheIv5MHjjTeusqnH7wlJkRa9N_6Rttex0BuqqTOB67H9B8V1P4wxmWOnFsYIULQfjAw0MF4z_27QjVP7eF_gd5BAh1SI7oTu6fQcs6Y-z-BoiRwGYlRMAfTmpVvN-0eTV5GkAPAk_zOpWu4y66YV0pPRJWZTTyYyJ4LNfROdKVHQms4oIwuRQPPBZz9w0lo0Eh9yT5FGaJLwP1EGiGe-Fh-QvnLh6Pc0wpPtdau0yNz_zAiJq9ctKoVAA4r1J-Vr8hl1I6lJ-3GGNw4CpSbv8wEkd_vKmK5q-BJW3qnf5GvrOm54c6HCDkvp-Id0CjCxUGVVAvOyi7ofiaOvyg8MhvH535GyKmzMfIiBuEzZmbLgp2cwWBmACL_e2HpWfZIaKliWyqf8f9UcSF3hiK8mN0166E1-HVbrb0Zw38aU1BkI5PaUwxm2N20_2mqeyAMX--gJ5vHyCQBcMfIDmLm3AWAm32tVcrts97JjcoDwV4U8ZGFRtssa3oSSg-qdETcS8VliglLTxE-QwmWzUZg=w1502-h630-no)
 
 ### [Kings Rest](Kings-Rest)
+`Captain Steadin was the last survivor of his regiment. He built a lean-to and decided he'd head home once his wounds healed. But over time, the wound never healed and the lean-to expanded to a ramshackle scrap-mansion. Now grey-bearded and peg-legged, Cpt. Steadin (ret.) runs the tavern with an iron fist- the dragon that took his real one is still out there.`
 ### [Castle Ward](Castle-Ward)
 ### [City of the Dead](City-of-the-Dead)
 ### [Colosseum](Colosseum)
