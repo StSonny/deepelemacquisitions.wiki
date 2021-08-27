@@ -19,7 +19,6 @@
 | p08p02p00  | Deep Elem, Stables | |
 | p08p02p00a | Deep Elem Acquisitions | |
 | p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
-| p17p05p00  | Deep Elem, High Road East | |
 | p21p05p00  | Deep Elem, High Road Bridge | |
 | p22p05p00  | Deep Elem, East Gate | |
 | p23p05p00  | Road to Breakwater | |
@@ -30,7 +29,6 @@
 ### Misc Deep Elem Underground 
 | ResRef | Name | Description |
 | - | - |:-:|
-| p17p05n01  | Deep Elem, High Road East Underground | |
 | p21p05n01  | Deep Elem, High Road Bridge Underground | |
 | p22p05n01  | Deep Elem, East Gate Underground | |
 | p09p02n01  | Deep Elem, Kings Rest Underground | |
