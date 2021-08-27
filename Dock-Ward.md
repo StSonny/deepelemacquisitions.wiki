@@ -1,23 +1,26 @@
 | ResRef | Name | Description |
 | - | - |:-:|
-| p17p04p00  | Dock Ward | |
-| p17p04p00a | Dock Ward Interior(s) | |
-| p17p04p00b | Dock Ward Tavern | |
-| p17p04p00c | Dock Ward Livery | |
-| p17p04p00d | Dock Ward Warehouse | |
-| p17p04n00  | Dock Ward substructure | |
+| p17p04p00  | Deep Elem, Dock Ward | |
+| p17p04p00a | Deep Elem, Dock Ward Interior(s) | |
+| p17p04p00b | Deep Elem, Dock Ward Tavern | |
+| p17p04p00c | Deep Elem, Dock Ward Livery | |
+| p17p04p00d | Deep Elem, Dock Ward Warehouse | |
+| p17p04n00  | Deep Elem, Dock Ward substructure | |
+| p17p05p00  | Deep Elem, Dock Elem, High Road East | |
+| p17p05n00  | Deep Elem, Dock Elem, High Road East substructure | |
+
 ***
-### Dock Ward Mines
+### Mines
 | ResRef | Name | Description |
 | - | - |:-:|
 | p17p04n01  | Dock Ward Mines Level 1 | |
 ***
-### Dock Ward Catacombs
+### Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
 | p17p04n01a | Dock Ward Catacombs Level 1 | |
 ***
-### Dock Ward Labyrinth
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p17p04n01b | Dock Ward Labyrinth Level 1 | |
