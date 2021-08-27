@@ -6,11 +6,11 @@
 | p30p09p00b | Breakwater Tavern | |
 | p30p09p00c | Breakwater Livery | |
 | p30p09p00d | Breakwater Warehouse | |
+| p30p09n00  | Breakwater Mine | |
 ***
 ### Breakwater Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p30p09n00  | Breakwater Mine | |
 | p30p09n01  | Breakwater Mine Level 1 | |
 | p30p09n02  | Breakwater Mine Level 2 | |
 | p30p09n03  | Breakwater Mine Level 3 | |
