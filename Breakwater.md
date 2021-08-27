@@ -27,7 +27,7 @@
 | p29p07p00  | Breakwater, Forest Bog | |
 | p28p05p00  | Breakwater, Forest Swamp | |
 ***
-### Swamp Labyrinth
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p09n01  | Breakwater Labyrinth Level 1 | |
