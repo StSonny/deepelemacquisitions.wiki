@@ -7,18 +7,20 @@
 | p11p04p00d | Deep Elem, Sea Ward Warehouse | |
 | p11p04n00  | Deep Elem, Sea Ward substructure | |
 | p11p05p00  | Deep Elem, High Road West | |
+| p11p04p00a | Deep Elem, High Road West Interior(s) | |
+| p11p05n00  | Deep Elem, High Road West substructure | |
 ***
-### Sea Ward Mines
+### Mines
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p04n01  | Sea Ward Mines Level 1 | |
 ***
-### Sea Ward Catacombs
+### Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p04n01a | Sea Ward Catacombs Level 1 | |
 ***
-### Sea Ward Labyrinth
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p11p04n01b | Sea Ward Labyrinth Level 1 | |
