@@ -30,7 +30,6 @@
 ### Misc Deep Elem Underground 
 | ResRef | Name | Description |
 | - | - |:-:|
-| p11p05n01  | Deep Elem, High Road West Underground | |
 | p17p05n01  | Deep Elem, High Road East Underground | |
 | p21p05n01  | Deep Elem, High Road Bridge Underground | |
 | p22p05n01  | Deep Elem, East Gate Underground | |
