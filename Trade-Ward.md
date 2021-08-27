@@ -9,17 +9,17 @@
 | p21p05p00  | Deep Elem, High Road Bridge | |
 | p19p05n00  | Deep Elem, High Road Bridge substructure | |
 ***
-###  Mines
+### Mines
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p05n01  | Deep Elem, Trade Ward Mines Level 1 | |
 ***
-### Trade Ward Catacombs
+### Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p05n01a | Deep Elem, Trade Ward Catacombs Level 1 | |
 ***
-### Trade Ward Labyrinth
+### Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p05n01b | Deep Elem, Trade Ward Labyrinth Level 1 | |
