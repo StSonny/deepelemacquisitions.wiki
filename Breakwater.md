@@ -33,15 +33,15 @@
 | p28p09p00a | Breakwater, Boone's Farm House | |
 | p28p09n00  | Breakwater, Boone's Mine | |
 ***
-### Breakwater Swamp
+### Swamp
 | ResRef | Name | Description |
 | - | - |:-:|
-| p30p06p00  | Breakwater Swamp | |
-| p30p06n00  | Breakwater Swamp Labyrinth | |
+| p30p06p00  | Breakwater, Swamp | |
+| p30p06n00  | Breakwater, Swamp Labyrinth | |
 | p29p07p00  | Breakwater, Forest Bog | |
 | p28p05p00  | Breakwater, Forest Swamp | |
 ***
-### Breakwater Swamp Labyrinth
+### Swamp Labyrinth
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p09n01  | Breakwater Labyrinth Level 1 | |
