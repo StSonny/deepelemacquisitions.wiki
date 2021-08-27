@@ -9,7 +9,7 @@
 | p02p02p00d | Big Creek, Warehouse | |
 | p02p02n00  | Big Creek, substructure | |
 ***
-### Mine
+### Big Creek Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02n01  | Big Creek Mine Level 1 | |
