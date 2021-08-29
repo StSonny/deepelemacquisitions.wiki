@@ -5,9 +5,8 @@
 | p02p02p00  | Big Creek | |
 | p02p02p00a | Big Creek, Interior(s) | |
 | p02p02p00b | Big Creek, Tavern | |
-| p02p02p00c | Big Creek, Livery | |
-| p02p02p00d | Big Creek, Warehouse | |
-| p02p02n00  | Big Creek, substructure | |
+| p02p02p00c | Big Creek, Warehouse | |
+| p02p02n00  | Big Creek Underground | |
 ***
 ### Mine
 | ResRef | Name | Description |
