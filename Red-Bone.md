@@ -1,4 +1,5 @@
 ![Red Bone](https://lh3.googleusercontent.com/pw/AM-JKLU4mHQSwMpyg4tLLaHQnVEPcigOwibBPG8BFfxrFFJ5YxS5umuS45xsXkNCrf1qSN25F7NRUEDmSjQh9x-LT78lhtHIeLL7063B55jiyDrrS7eQsSIrJ1w-1-gZrBFzl3e7X2bdmhTbTGS7TGVkaVc3=w271-h173-no)
+![](https://lh3.googleusercontent.com/pw/AM-JKLUgbprLRHcGIqobNDObVyyyc0DHyLqL816yTcKSX-YOMjOTBN3zIClH8Y7s2AdVyUOHZI703hlb3B8zRbpLgfzYiicn3faf2sNg_DIYSW5OCUb_04M1jXbs3TdgbnfxH9YuzqVk9wF31IRuZf-G8z4z=w1465-h460-no)
 ***
 | ResRef | Name | Description |
 | - | - |:-:|
