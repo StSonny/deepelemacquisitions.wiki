@@ -6,16 +6,8 @@
 | de_custom_enc    | DMFI Custom Encounters            | DMFI Custom Encounters |
 | de_allegiance    | +)xx[::::> Fugue Plane <::::]xx(+ | Loss of awareness of one's identity |
 |  |  |  |
-| area500sparky    | x-+ 500 Commoner        | Sparky Spawner |
-| area501sparky    | x-+ 501 Herbivore       | Sparky Spawner |
-| area502sparky    | x-+ 502 Carnivore       | Sparky Spawner |
-| area503sparky    | x-+ 503 Merchant        | Sparky Spawner |
-| area504sparky    | x-+ 504 Defender        | Sparky Spawner |
-| area505sparky    | x-+ 505 Hostile         | Sparky Spawner |
 |  |  |  |
-| de_interiors0    | x-+ Build Template : Generic Interiors | Build Template |
-| de_interiors1    | x-+ Build Template : Interior, Wall    | Build Template |
-| _saddlebag_area  | x-+ SADDLEBAG_AREA |                |
+| _saddlebag_area  | x-+ SADDLEBAG_AREA | |
 |  |  |  |
 | de_tutorial01    | Animals                 | Tutorial / Development |
 | de_tutorial02    | Dead and Wild Magic     | Tutorial / Development |
