@@ -8,7 +8,9 @@
 | p02p07p00a | Red Bone Interior(s) | |
 | p02p07p00b | Red Bone Tavern | |
 | p02p07p00c | Red Bone Warehouse | |
-| p02p07p00c | Road to Red Bone | |
+| | | |
+| p10p06p00  | Road to Red Bone | |
+| p10p06n00  | Road to Red Bone substructure | |
 ***
 ### Mine
 | ResRef | Name | Description |
