@@ -3,7 +3,6 @@
 ***
 ### [Deep Elem Acquisitions](Deep-Elem-Acquisitions)
 ### [Kings Rest](Kings-Rest)
-`Captain Steadin was the last survivor of his regiment. He built a lean-to and decided he'd head home once his wounds healed. But over time, the wound never healed and the lean-to expanded to a ramshackle scrap-mansion. Now grey-bearded and peg-legged, Cpt. Steadin (ret.) runs the tavern with an iron fist- the dragon that took his real one is still out there.`
 ### [Castle Ward](Castle-Ward)
 ### [City of the Dead](City-of-the-Dead)
 ### [Colosseum](Colosseum)
