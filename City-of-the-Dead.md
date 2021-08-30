@@ -1,3 +1,5 @@
+![](https://lh3.googleusercontent.com/pw/AM-JKLXVF5R2BMr6WPOr-5qSV1RuZy9mPvdPByn4kZKWrEhkvBWNtbW6upPVJHnJBpLLubn3sHr7SK3Rx3BbfHoLPxmz_L-FkKEC9FVL160aMtLCwkCu9U78oBapouccebjILbTOEyjbuBYOekvPfXNpGpMl=w881-h419-no)
+***
 | ResRef | Name | Description |
 | - | - |:-:|
 | p13p06p00  | Deep Elem, City of the Dead West | |
