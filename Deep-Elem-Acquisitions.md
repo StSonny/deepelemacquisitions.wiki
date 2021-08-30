@@ -2,10 +2,8 @@
 ### Miscellaneous Systems and Build Templates
 | ResRef | Name | Description |
 | - | - |:-:|
-| alleyslink_pw_ba | alleyslink_pw_base_v2  | Alleyslink's PW Base v2.0: CEP Area Zero |
-|  |  |  |
-| de_custom_enc    | DMFI Custom Encounters            | DMFI Custom Encounters |
 | de_noaccess      | +- No Access                      | DM & Builders only |
+| de_custom_enc    | DMFI Custom Encounters            | DMFI Custom Encounters |
 | de_allegiance    | +)xx[::::> Fugue Plane <::::]xx(+ | Loss of awareness of one's identity |
 |  |  |  |
 | area500sparky    | x-+ 500 Commoner        | Sparky Spawner |
