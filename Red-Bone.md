@@ -9,7 +9,7 @@
 | p02p07p00b | Red Bone Tavern | |
 | p02p07p00c | Red Bone Warehouse | |
 ***
-### Red Bone Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p07n01  | Red Bone Mine Level 1 | |
@@ -18,13 +18,13 @@
 ### Roberts Farm
 | ResRef | Name | Description |
 | - | - |:-:|
-| p03p07p00  | Red Bone, Roberts Farm | |
-| p03p07p00a | Red Bone, Roberts Farm House | |
-| p03p07n00  | Red Bone, Roberts Mine | |
+| p03p07p00  | Roberts Farm | |
+| p03p07p00a | Roberts Farm House | |
+| p03p07n00  | Roberts Mine | |
 ***
 ### Rice Farm
 | ResRef | Name | Description |
 | - | - |:-:|
-| p05p06p00  | Red Bone, Rice Farm | |
-| p05p06p00a | Red Bone, Rice Farm House | |
-| p05p06n00  | Red Bone, Rice Mine | |
+| p05p06p00  | Rice Farm | |
+| p05p06p00a | Rice Farm House | |
+| p05p06n00  | Rice Mine | |
