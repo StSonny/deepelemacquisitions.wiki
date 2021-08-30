@@ -1,5 +1,4 @@
-![](https://lh3.googleusercontent.com/pw/AM-JKLWArUYJLF9FHgnuPAZnL-PK5RdR_cgZdAXPB0_Nzw62hTdQJQ4C0kWC6AWAcZpQboCGDSPfA_xL6uPJdhSTjk7Q1Tlg8exAZOk5dp3jjUqxa4_WSucmbrLtgrXGtiRow4GgMolOrnhcYFpOB7F73hjJ=w403-h562-no)
-| ResRef | Name | Description |
+![](https://lh3.googleusercontent.com/pw/AM-JKLWqdoxyddTTs-lzfIAEi-K65ZNPPqKolZgJAitkBUmBp6u5J1oSzBU2vxptxdklbUHuF7FY2VmvitymUOCFTJdk7Q3t8XrMc-CeLIsSz1EgrIaCuyyjZu8i4uhvlAhFhyH2Kvwm2S_FfjXoCKmktRDz=w616-h545-no)| ResRef | Name | Description |
 | - | - |:-:|
 | p12p02p00  | Colosseum | |
 | p12p02p00a | Colosseum Interior(s) | |
