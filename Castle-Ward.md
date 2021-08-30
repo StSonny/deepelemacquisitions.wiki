@@ -1,3 +1,5 @@
+![](https://lh3.googleusercontent.com/pw/AM-JKLW2k9QsWnYlT_45n7tGujtw8hSLFdOMmpLCDEId2XCk78E8v3NzTW4zLyplxVJnjKLu8n4Ghvy4T3wESWa8W14tXCQata6GG_r6XCgf4ZhE0X2G15OqsNqRSYVzhaUJdSdFKJiDeBg1TZCkj6NODMD9=w763-h915-no)
+***
 | ResRef | Name | Description |
 | - | - |:-:|
 | p12p04p00  | Castle Ward West | |
