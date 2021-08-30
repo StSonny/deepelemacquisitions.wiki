@@ -15,3 +15,4 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p18p04p00  | Deep Elem, Docks | |
+| p18p04n00  | Deep Elem, Docks substructure | |
