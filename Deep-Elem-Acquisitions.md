@@ -1,3 +1,4 @@
+![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
 ### Miscellaneous Systems and Build Templates
 | ResRef | Name | Description |
 | - | - |:-:|
