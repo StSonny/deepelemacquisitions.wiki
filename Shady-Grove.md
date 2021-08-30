@@ -9,6 +9,9 @@
 | p19p14p00b | Shady Grove Tavern | |
 | p19p14p00c | Shady Grove Warehouse | |
 | p19p14n00  | Shady Grove substructure | |
+| | | |
+| p18p06p00  | Road to Shady Grove | |
+| p18p06n00  | Road to Shady Grove substructure | |
 ***
 ### Mine
 | ResRef | Name | Description |
