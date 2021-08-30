@@ -6,9 +6,7 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02p00  | Deep Elem, Stables | |
-| p08p02p00a | Deep Elem Oubliette    | Jail/Dungeon |
-
-
+| p08p02p00a | Deep Elem,  Oubliette    | Jail/Dungeon |
 ### Miscellaneous
 | ResRef | Name | Description |
 | - | - |:-:|
