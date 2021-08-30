@@ -21,16 +21,8 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p30p06p00  | Swamp | |
-| p30p06n00  | Swamp Labyrinth | |
-| | | |
 | p29p07p00  | Forest Bog | |
 | p28p05p00  | Forest Swamp | |
-***
-### Labyrinth
-| ResRef | Name | Description |
-| - | - |:-:|
-| p30p09n01  | Labyrinth Level 1 | |
-| p30p09n02  | Labyrinth Level 2 | |
 ***
 ### Baker Farm
 | ResRef | Name | Description |
