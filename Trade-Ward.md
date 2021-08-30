@@ -3,11 +3,11 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p05p00  | Deep Elem, Trade Ward | |
+| p19p05n00  | Deep Elem, Trade Ward substructure | |
 | p19p05p00a | Deep Elem, Trade Ward Interior(s) | |
 | p19p05p00b | Deep Elem, Trade Ward Tavern | |
-| p19p05p00c | Deep Elem, Trade Ward Livery | |
 | p19p05p00d | Deep Elem, Trade Ward Warehouse | |
-| p19p05n00  | Deep Elem, Trade Ward substructure | |
+| | | |
 | p21p05p00  | Deep Elem, High Road Bridge | |
 | p19p05n00  | Deep Elem, High Road Bridge substructure | |
 | p18p06p00  | Road to Shady Grove | |
