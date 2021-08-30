@@ -1,10 +1,12 @@
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
-
+| ResRef | Name | Description |
+| - | - |:-:|
+| p08p02n00 | Deep Elem Acquisitions | |
+### Stables
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02p00  | Deep Elem, Stables | |
-| p08p02p00a | Deep Elem Acquisitions | |
-| p08p02p00b | Deep Elem Oubliette    | Jail/Dungeon |
+| p08p02p00a | Deep Elem Oubliette    | Jail/Dungeon |
 
 
 ### Miscellaneous Systems and Build Templates
