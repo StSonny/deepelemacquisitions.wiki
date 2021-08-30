@@ -9,7 +9,7 @@
 | p08p02p00a | Deep Elem Oubliette    | Jail/Dungeon |
 
 
-### Miscellaneous Systems
+### Miscellaneous
 | ResRef | Name | Description |
 | - | - |:-:|
 | de_noaccess      | +- No Access                      | DM & Builders only |
