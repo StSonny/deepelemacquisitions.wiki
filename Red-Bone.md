@@ -4,19 +4,16 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p07p00  | Red Bone | |
+| p02p07n00  | Red Bone substructure | |
 | p02p07p00a | Red Bone Interior(s) | |
 | p02p07p00b | Red Bone Tavern | |
-| p02p07p00c | Red Bone Livery | |
-| p02p07p00d | Red Bone Warehouse | |
-| p02p07n00  | Red Bone Mine | |
+| p02p07p00c | Red Bone Warehouse | |
 ***
 ### Red Bone Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p07n01  | Red Bone Mine Level 1 | |
 | p02p07n02  | Red Bone Mine Level 2 | |
-| p02p07n03  | Red Bone Mine Level 3 | |
-| p02p07n04  | Red Bone Mine Level 4 | |
 ***
 ### Roberts Farm
 | ResRef | Name | Description |
