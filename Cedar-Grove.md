@@ -7,6 +7,9 @@
 | p11p14p00a | Cedar Grove Interior(s) | |
 | p11p14p00b | Cedar Grove Tavern | |
 | p11p14p00d | Cedar Grove Warehouse | |
+| | | |
+| p10p06p00  | Road to Cedar Grove | |
+| p10p06n00  | Road to Cedar Grove substructure | |
 ***
 ### Mine
 | ResRef | Name | Description |
