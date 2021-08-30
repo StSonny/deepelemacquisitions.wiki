@@ -4,9 +4,9 @@
 | - | - |:-:|
 | p15p06p00  | Deep Elem, City of the Dead East | |
 | p15p06n00  | Deep Elem, City of the Dead East substructure| |
+| | | |
 | p13p06p00  | Deep Elem, City of the Dead West | |
 | p13p06n00  | Deep Elem, City of the Dead West substructure| |
-
 ### East Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
@@ -14,8 +14,6 @@
 | p15p06n02  | City of the Dead East Catacombs Level2 | |
 | p15p06n03  | City of the Dead East Catacombs Level3 | |
 | p15p06n04  | City of the Dead East Catacombs Level4 | |
-
-
 ### West Catacombs
 | ResRef | Name | Description |
 | - | - |:-:|
