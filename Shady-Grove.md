@@ -7,33 +7,14 @@
 | p19p14p00  | Shady Grove | |
 | p19p14p00a | Shady Grove Interior(s) | |
 | p19p14p00b | Shady Grove Tavern | |
-| p19p14p00c | Shady Grove Livery | |
-| p19p14p00d | Shady Grove Warehouse | |
-| p19p14n00  | Shady Grove Mine | |
+| p19p14p00c | Shady Grove Warehouse | |
+| p19p14n00  | Shady Grove substructure | |
 ***
-### Shady Grove Mine
+### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
 | p19p14n01  | Shady Grove Mine Level1 | |
 | p19p14n02  | Shady Grove Mine Level2 | |
-| p19p14n03  | Shady Grove Mine Level3 | |
-| p19p14n04  | Shady Grove Mine Level4 | |
-***
-### Shady Grove Catacombs
-| ResRef | Name | Description |
-| - | - |:-:|
-| p19p14n01a | Shady Grove Catacombs Level1 | |
-| p19p14n02a | Shady Grove Catacombs Level2 | |
-| p19p14n03a | Shady Grove Catacombs Level3 | |
-| p19p14n04a | Shady Grove Catacombs Level4 | |
-***
-### Timeless Tower Labyrinth
-| ResRef | Name | Description |
-| - | - |:-:|
-| p19p14n01b | Shady Grove Labyrinth Level 1 | |
-| p19p14n02b | Shady Grove Labyrinth Level 2 | |
-| p19p14n03b | Shady Grove Labyrinth Level 3 | |
-| p19p14n04b | Shady Grove Labyrinth Level 4 | |
 ***
 ### Smith Farm
 | ResRef | Name | Description |
