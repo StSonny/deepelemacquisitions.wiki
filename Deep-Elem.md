@@ -2,7 +2,7 @@
 ![](https://lh3.googleusercontent.com/pw/AM-JKLXLEXDThuhDajaPX7vw0t6WjGmSkNm4-1WvW9T4S0wh1758q4PhD88RmN8kRU0DjukWHQQ1Jcy-NFw-2xLZ3pUPT15iNCy26FpFhGH2eZzNDCeX8xlKatJ1h_SnHJ0jsE8rVSXuXdz7muBXJJvnufVc=w1559-h654-no)
 ***
 | - | - | - | - |:-:|
-| [Castle Ward](Castle-Ward) | [Dock Ward](Dock-Ward) | [Sea Ward](Sea-Ward) | [Trade Ward](Trade-Ward) |
+[Castle Ward](Castle-Ward) +)xx[:::> <:::]xx(+ [Dock Ward](Dock-Ward) +)xx[:::> <:::]xx(+ [Sea Ward](Sea-Ward) +)xx[:::> <:::]xx(+ [Trade Ward](Trade-Ward) |
 
 ### [City of the Dead](City-of-the-Dead)
 ### [Timeless Tower](Timeless-Tower)
