@@ -3,10 +3,8 @@
 ***
 | ResRef | Name | Description |
 | - | - |:-:|
-| ### [Castle Ward](Castle-Ward) | ### [Dock Ward](Dock-Ward) | ### [Sea Ward](Sea-Ward) |
+| [Castle Ward](Castle-Ward) | [Dock Ward](Dock-Ward) | [Sea Ward](Sea-Ward) | [Trade Ward](Trade-Ward) |
 ### [City of the Dead](City-of-the-Dead)
-
-### [Trade Ward](Trade-Ward)
 ### [Timeless Tower](Timeless-Tower)
 ***
 ### King's Rest Tavern (Start)
