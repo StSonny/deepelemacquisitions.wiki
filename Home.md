@@ -1,4 +1,5 @@
-An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module. 
+An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
+ 
 [NwN EE server list](https://nwn.beamdog.net/)
 
 ![Deep Elem Mines](https://lh3.googleusercontent.com/pw/AM-JKLV6p_fNNdYgQRlUNXKgIxkE84_oLhN4ycUtQSlKVa3teWG2G9Eyxm35f1ymfXrSv4PMDSsuri66E2nWbSYyFLN_qNi2nk37mcswjtK8MJxD0li46OlNYAIXlNzT4DPl2ffCPyJai46mtZX4zyGcVeaj=w609-h498-no)
