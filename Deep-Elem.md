@@ -17,6 +17,16 @@
 | p09p02n00  | Deep Elem, Kings Rest substructure | |
 | p09p02p00a | Kings Rest Tavern      | Start |
 ***
+![](https://lh3.googleusercontent.com/pw/AM-JKLWqdoxyddTTs-lzfIAEi-K65ZNPPqKolZgJAitkBUmBp6u5J1oSzBU2vxptxdklbUHuF7FY2VmvitymUOCFTJdk7Q3t8XrMc-CeLIsSz1EgrIaCuyyjZu8i4uhvlAhFhyH2Kvwm2S_FfjXoCKmktRDz=w616-h545-no)
+***
+| ResRef | Name | Description |
+| - | - |:-:|
+| p12p02p00  | Colosseum | |
+| p12p02n00  | Colosseum substructure | |
+| p12p02p00a | Colosseum Interior(s) | |
+| p12p02p00b | Colosseum Tavern | |
+| p12p02p00c | Colosseum Warehouse | |
+***
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
 | ResRef | Name | Description |
 | - | - |:-:|
