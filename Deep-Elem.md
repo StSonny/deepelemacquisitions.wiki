@@ -2,7 +2,7 @@
 ![](https://lh3.googleusercontent.com/pw/AM-JKLXLEXDThuhDajaPX7vw0t6WjGmSkNm4-1WvW9T4S0wh1758q4PhD88RmN8kRU0DjukWHQQ1Jcy-NFw-2xLZ3pUPT15iNCy26FpFhGH2eZzNDCeX8xlKatJ1h_SnHJ0jsE8rVSXuXdz7muBXJJvnufVc=w1559-h654-no)
 ***
 +)xx[:::> [Castle Ward](Castle-Ward) ::: [Dock Ward](Dock-Ward) ::: [Sea Ward](Sea-Ward) ::: [Trade Ward](Trade-Ward)  <:::]xx(+
-| Ward | Ward | Ward | Ward |
+|||||
 | - | - | - |:-:|
 | [Castle Ward](Castle-Ward) | [Dock Ward](Dock-Ward) | [Sea Ward](Sea-Ward) | [Trade Ward](Trade-Ward) |
 
