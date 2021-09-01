@@ -3,7 +3,6 @@
 ***
 ### [Castle Ward](Castle-Ward)
 ### [City of the Dead](City-of-the-Dead)
-### [Colosseum](Colosseum)
 ### [Dock Ward](Dock-Ward)
 ### [Sea Ward](Sea-Ward)
 ### [Trade Ward](Trade-Ward)
