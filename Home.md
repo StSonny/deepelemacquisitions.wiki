@@ -11,12 +11,21 @@ An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
 Module uses the following custom content;
 
 [CEP 2.65 (Community Expansion Pack)](https://neverwintervault.org/cep)
+CEP 2.66: cep2_2_66_full.7z - Full download
 
 [Static Placeables for CEP 2.65](https://neverwintervault.org/project/nwn1/hakpak/static-placeables-cep-both-24a-and-265)
 
 [CEP 2.65 Scripts and Blueprints Hak Pak](https://neverwintervault.org/project/nwn1/hakpak/cep-265-scripts-and-blueprints-hak-pak)
 
-[Neverwinter Nights facelift haks](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks)
-
-[Alternate Combat Animations Pack (ACP v4.0)](https://neverwintervault.org/project/nwn1/hakpak/original-hakpak/alternate-combat-animations-pack-acp-v40)
+[Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks)
+biocity.7z
+https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824
+biomines.7z
+https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903
+biointerior.7z
+https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=12784
+bioforest.7z
+https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34297
+biorural.7z
+https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098
 
