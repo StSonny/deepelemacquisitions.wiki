@@ -18,10 +18,10 @@ Module uses the following custom content;
 
 [CEP 2.65 Scripts and Blueprints Hak Pak](https://neverwintervault.org/project/nwn1/hakpak/cep-265-scripts-and-blueprints-hak-pak)
 
-[Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks)
-[biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824)
-[biomines.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903)
-[biointerior.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=12784)
-[bioforest.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34297)
+[Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks) : 
+[biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824), 
+[biomines.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903), 
+[biointerior.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=12784), 
+[bioforest.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34297), 
 [biorural.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098)
 
