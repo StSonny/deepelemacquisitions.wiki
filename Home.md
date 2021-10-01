@@ -11,7 +11,8 @@ An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
 Module uses the following custom content;
 
 [CEP 2.65 (Community Expansion Pack)](https://neverwintervault.org/cep)
-[CEP 2.66: cep2_2_66_full.7z - Full](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=38526)
+
+[CEP 2.66: cep2_2_66_full.7z - Full](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=38526), 
 [outdated: CEP 2.65: cep_2_65_full.7z - Full](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=30393)
 
 [Static Placeables for CEP 2.65](https://neverwintervault.org/project/nwn1/hakpak/static-placeables-cep-both-24a-and-265)
