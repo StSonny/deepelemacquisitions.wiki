@@ -16,8 +16,6 @@ Module uses the following custom content;
 
 [Static Placeables for CEP 2.65](https://neverwintervault.org/project/nwn1/hakpak/static-placeables-cep-both-24a-and-265)
 
-[CEP 2.65 Scripts and Blueprints Hak Pak](https://neverwintervault.org/project/nwn1/hakpak/cep-265-scripts-and-blueprints-hak-pak)
-
 [Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks) : 
 [biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824), 
 [biomines.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903), 
@@ -25,3 +23,35 @@ Module uses the following custom content;
 [bioforest.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34297), 
 [biorural.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098)
 
+
+tlk: cep260
+
+HAK list:
+cep2_add_doors
+cep2_add_loads
+cep2_add_phenos1
+cep2_add_phenos2
+cep2_add_phenos3
+cep2_add_phenos4
+cep2_add_reforge
+cep2_add_skies
+cep2_ext_tiles
+cep2_add_tiles1
+cep2_add_tiles2
+cep2_top_2_66
+cep2_build
+cep2_custom
+cep2_core0
+cep2_core1
+cep2_core2
+cep2_core3
+cep2_core4
+cep2_core5
+cep2_core6
+cep2_core7
+cep2_staticp_v26
+biocity
+bioforest
+biointerior
+biomines
+biorural
