@@ -24,8 +24,8 @@ Module uses the following custom content;
 [biorural.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098)
 
 tlk: cep260
-{{plainlist|
 HAK list:
+{{plainlist|
 *cep2_add_doors
 *cep2_add_loads
 *cep2_add_phenos1
