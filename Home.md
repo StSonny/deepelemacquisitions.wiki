@@ -56,3 +56,13 @@ bioforest<br>
 biointerior<br>
 biomines<br>
 biorural
+
+***
+
+Genisys Guile CEP v2.66 Community Base Module
+Axe Murderer's Killer Death System 1 v2.2
+Neshke's Extendable Spawning System (NESS) v8.1.3
+Port Me NPC by Axe
+Killer Pub People by Axe
+Ivodon Persistent Inn System
+ORSv5.1 - Olander's Realistic Systems
