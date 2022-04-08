@@ -10,7 +10,7 @@ An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
 ***
 Module uses the following custom content;
 
-[CEP 2.65 (Community Expansion Pack)](https://neverwintervault.org/cep)
+[CEP (Community Expansion Pack)](https://neverwintervault.org/cep)
 
 [Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks) : 
 [biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824), 
