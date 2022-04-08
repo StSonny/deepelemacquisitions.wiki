@@ -21,7 +21,6 @@ Module uses the following custom content;
 
 
 Genisys Guile CEP Community Base Module<br>
-Axe Murderer's Killer Death System 1 v2.2<br>
 Neshke's Extendable Spawning System (NESS) v8.1.3<br>
 Port Me NPC by Axe<br>
 Killer Pub People by Axe<br>
