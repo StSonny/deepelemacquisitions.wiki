@@ -11,7 +11,9 @@ An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
 Module uses the following custom content;
 
 [CEP (Community Expansion Pack)](https://neverwintervault.org/cep)
+
 [Water Village Tileset Update](https://neverwintervault.org/project/nwn1/hakpak/tileset/water-village-tileset-update)
+
 [Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks) : 
 [biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824), 
 [biomines.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903), 
