@@ -1,4 +1,4 @@
-An effort to document a [Neverwinter Nights EE](http://nwn.beamdog.com/) module.
+# [Neverwinter Nights EE](http://nwn.beamdog.com/)
  
 [NwN EE server list](https://nwn.beamdog.net/)
 
