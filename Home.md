@@ -1,10 +1,10 @@
-# [Neverwinter Nights EE](http://nwn.beamdog.com/)
+[Neverwinter Nights EE](http://nwn.beamdog.com/)
  
-### [NwN EE server list](https://nwn.beamdog.net/)
+[NwN EE server list](https://nwn.beamdog.net/)
 
 ![](https://lh3.googleusercontent.com/pw/AMWts8CUDG7g2uGYrmHpiLRC5tAHSPyfvlJ1XpjdhibT06aqLc2tdUqLRYaJtFtCfaycgjjbMvAr3oCL8qA0pld-G-9vy8NnkqwnPJlO5iWamgIxFH92Wwjmr8bK9LPSKIgWyY6KLzevhlgSyUfp2fXAFdML2Q=w609-h498-no)
 ***
-![Deep Elem Mines](https://lh3.googleusercontent.com/pw/AM-JKLV6p_fNNdYgQRlUNXKgIxkE84_oLhN4ycUtQSlKVa3teWG2G9Eyxm35f1ymfXrSv4PMDSsuri66E2nWbSYyFLN_qNi2nk37mcswjtK8MJxD0li46OlNYAIXlNzT4DPl2ffCPyJai46mtZX4zyGcVeaj=w609-h498-no)
+![Deep Elem Mines](https://lh3.googleusercontent.com/pw/AMWts8A6vQtAWsqm8h8tsXiXtaZZNfShl4o3Gl2PmRDsZTb69yJITUYX3igpG46BGimftCkRztopYAaN5r5QusWU3W85raf-lTafFly1SZrKBf-dnhfUBjyuUFYmAbsUMU8mkI1V2cK2DeIXEBARvQjfZSFG-g=w1130-h872-no)
 ***
 ![](https://lh3.googleusercontent.com/pw/AM-JKLU-egAIlFksAWdzVOim91Q0Jc0YfOVXPuXysUgwMA1Fi0UjiocCvJTHS1Fp4M07hc2-cSolnjot2xjqVh--bcQPmyfIZC8Fk3NZnSJfg-eTgRVbG_tacpHwyt-EryE76HGCcMAJt8y37ha7I2p5fKiZ=w1179-h506-no)
 ***
