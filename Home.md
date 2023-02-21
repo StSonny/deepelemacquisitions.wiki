@@ -1,6 +1,6 @@
 # [Neverwinter Nights EE](http://nwn.beamdog.com/)
  
-[NwN EE server list](https://nwn.beamdog.net/)
+### [NwN EE server list](https://nwn.beamdog.net/)
 
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUbH-7dUxV7habxKMmvtphmlJCudS-7SBcUd6I_uLTmA4jLXoYlMk6BcpARMDvb1-QcVz1fsj2dtPWseymalpxz7tb9sC6E_6yTukWYbSfLPXsvjAO_JoZjflAUDp9GPisLMvbhNva5-37qyI5aCGjV=w934-h325-no)
 ***
