@@ -2,7 +2,7 @@
  
 [NwN EE server list](https://nwn.beamdog.net/)
 
-<center>![](https://lh3.googleusercontent.com/pw/AMWts8CUDG7g2uGYrmHpiLRC5tAHSPyfvlJ1XpjdhibT06aqLc2tdUqLRYaJtFtCfaycgjjbMvAr3oCL8qA0pld-G-9vy8NnkqwnPJlO5iWamgIxFH92Wwjmr8bK9LPSKIgWyY6KLzevhlgSyUfp2fXAFdML2Q=w609-h498-no)</center>
+![Alignment=middle](https://lh3.googleusercontent.com/pw/AMWts8CUDG7g2uGYrmHpiLRC5tAHSPyfvlJ1XpjdhibT06aqLc2tdUqLRYaJtFtCfaycgjjbMvAr3oCL8qA0pld-G-9vy8NnkqwnPJlO5iWamgIxFH92Wwjmr8bK9LPSKIgWyY6KLzevhlgSyUfp2fXAFdML2Q=w609-h498-no)
 ***
 ![Deep Elem Mines](https://lh3.googleusercontent.com/pw/AMWts8A6vQtAWsqm8h8tsXiXtaZZNfShl4o3Gl2PmRDsZTb69yJITUYX3igpG46BGimftCkRztopYAaN5r5QusWU3W85raf-lTafFly1SZrKBf-dnhfUBjyuUFYmAbsUMU8mkI1V2cK2DeIXEBARvQjfZSFG-g=w1130-h872-no)
 ***
