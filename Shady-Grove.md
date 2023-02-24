@@ -1,5 +1,3 @@
-![Shady Grove](https://lh3.googleusercontent.com/pw/AM-JKLVaNE5rHF-csWP_50L_fCOrcLmLy50X9ZQdu1f6D0ji_HGNLSsHDNMXLyoY23bvUpZ24t9B_MyV9Qq2HO3XMA-ftHGDPOb3bynhYfXCWCp7GZkLf38wEGPcnWG8ohckNLTyK5w93jhtELshkkTtGdzx=w267-h266-no)
-
 ![](https://lh3.googleusercontent.com/pw/AM-JKLWuAMvsKQ1QAYlP58AgVcqsWfa2g-G3Trg0np89hr3Kku7Ft8TghnfaNI71DBpar6d5n_3UDzEMTnHJveHXWiEcWAYVZCsoqQBuw7quhxuqzxq7nJewSxIQzYUd_IY3AATH22XxnfusyJnaC9UKW7ow=w509-h936-no)
 ***
 | ResRef | Name | Description |
