@@ -2,16 +2,16 @@
 | ResRef | Name | Description |
 | - | - |:-:|
 | p02p02p00  | Big Creek | ![Big Creek](https://lh3.googleusercontent.com/pw/AM-JKLUbl1QTduBu5gI1CfQ-jB1HphIcgDB4TWbaNJkJNQveHpaEg48Yoj9tVAJ3iIqu3IoIldkaH79mKV9EkPRHqsnV3UPIxvv1NpIOxncTyLcpfbmDrRjcqUQDakdWM7D-35cez5HYpBK-f_TywccPFN9_=w270-h175-no) |
-| p02p02p00  | Big Creek Interior(s) | |
-| p02p02p00b | Big Creek Tavern | |
-| p02p02p00c | Big Creek Warehouse | |
+| p02p02p00  | Big Creek | Interior(s) |
+| p02p02p00b | Big Creek | Tavern |
+| p02p02p00c | Big Creek | Warehouse |
 ***
 ### Mine
 | ResRef | Name | Description |
 | - | - |:-:|
-| p02p02n01  | Big Creek Mine Level 1 | |
-| p02p02n02  | Big Creek Mine Level 2 | |
-| p02p02n03  | Big Creek Mine Level 3 | |
+| p02p02n01  | Big Creek Mine | Level 1 |
+| p02p02n02  | Big Creek Mine | Level 2 |
+| p02p02n03  | Big Creek Mine | Level 3 |
 ***
 ### Baldwin Farm
 | ResRef | Name | Description |
