@@ -16,9 +16,10 @@
 ### Baldwin Farm
 | ResRef | Name | Description |
 | - | - |:-:|
-| p05p02p00  | Baldwin Farm | |
-| p05p02p00a | Baldwin Farm House | |
-| p05p02n00  | Baldwin Mine | |
+| bc_p04p01p00 | Baldwin Farm | |
+| bc_p04p01p10 | Baldwin Farm | Interior(s) |
+| bc_p04p01p10 | Baldwin Farm | House |
+| bc_p04p01n01 | Baldwin | Mine |
 ***
 ### Bevins Farm
 | ResRef | Name | Description |
