@@ -15,7 +15,7 @@
 ***
 ### Baldwin Farm
 | ResRef | Name | Description | ResRef | Name | Description |
-| - | - | - | - | - | - |:-:|
+| - | - | - | - | - |:-:|
 | bc_p04p01p00 | Baldwin Farm | | bc_p04p01p10 | Baldwin Farm | House |
 | bc_p04p01p10 | Baldwin Farm | Interior(s) | | | |
 | bc_p04p01n01 | Baldwin | Mine | | | |
