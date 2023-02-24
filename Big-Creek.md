@@ -4,7 +4,8 @@
 | p02p02p00  | Big Creek | |
 | p02p02p00  | Big Creek Interior(s) | |
 | p02p02p00b | Big Creek Tavern | |
-| p02p02p00c | Big Creek Warehouse | |![Big Creek](https://lh3.googleusercontent.com/pw/AM-JKLUbl1QTduBu5gI1CfQ-jB1HphIcgDB4TWbaNJkJNQveHpaEg48Yoj9tVAJ3iIqu3IoIldkaH79mKV9EkPRHqsnV3UPIxvv1NpIOxncTyLcpfbmDrRjcqUQDakdWM7D-35cez5HYpBK-f_TywccPFN9_=w270-h175-no)
+| p02p02p00c | Big Creek Warehouse | |
+![Big Creek](https://lh3.googleusercontent.com/pw/AM-JKLUbl1QTduBu5gI1CfQ-jB1HphIcgDB4TWbaNJkJNQveHpaEg48Yoj9tVAJ3iIqu3IoIldkaH79mKV9EkPRHqsnV3UPIxvv1NpIOxncTyLcpfbmDrRjcqUQDakdWM7D-35cez5HYpBK-f_TywccPFN9_=w270-h175-no)
 
 ***
 ### Mine
