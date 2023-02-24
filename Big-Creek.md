@@ -1,7 +1,7 @@
 ![](https://lh3.googleusercontent.com/pw/AM-JKLX2_ot1XxI9awHWFcw3sYFFf6oDsuSOeM2VP91l_N4XGFqpGvFoSzzpluVC8CVpbIgqq_RQaN0DK6pyleKXzGMzO4WCjeH8OKeZYot0Ep5J4i2215qTdNhDvsYmcm8rFCUDK50oDhc9PO-0JN1GVT9m=w1559-h561-no)
 | ResRef | Name | Description |
 | - | - |:-:|
-| bc_p01p01p00  | Big Creek | ![Big Creek](https://lh3.googleusercontent.com/pw/AM-JKLUbl1QTduBu5gI1CfQ-jB1HphIcgDB4TWbaNJkJNQveHpaEg48Yoj9tVAJ3iIqu3IoIldkaH79mKV9EkPRHqsnV3UPIxvv1NpIOxncTyLcpfbmDrRjcqUQDakdWM7D-35cez5HYpBK-f_TywccPFN9_=w270-h175-no) |
+| bc_p01p01p00  | Big Creek | |
 | bc_p01p01n00  | Big Creek | Interior(s) |
 | bc_p01p01p10  | Big Creek | Tavern |
 | bc_p01p01p20  | Big Creek | Warehouse |
