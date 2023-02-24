@@ -22,9 +22,9 @@ Module uses the following custom content;
 [biorural.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098)
 
 
-Genisys Guile CEP Community Base Module<br>
-Neshke's Extendable Spawning System (NESS) v8.1.3<br>
-Port Me NPC by Axe<br>
-Killer Pub People by Axe<br>
-Ivodon Persistent Inn System<br>
-ORSv5.1 - Olander's Realistic Systems
+* Genisys Guile CEP Community Base Module<br>
+* Neshke's Extendable Spawning System (NESS) v8.1.3<br>
+* Port Me NPC by Axe<br>
+* Killer Pub People by Axe<br>
+* Ivodon Persistent Inn System<br>
+* ORSv5.1 - Olander's Realistic Systems
