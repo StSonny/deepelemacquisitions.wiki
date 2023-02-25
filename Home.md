@@ -5,7 +5,7 @@
 ![](https://lh3.googleusercontent.com/pw/AMWts8CUDG7g2uGYrmHpiLRC5tAHSPyfvlJ1XpjdhibT06aqLc2tdUqLRYaJtFtCfaycgjjbMvAr3oCL8qA0pld-G-9vy8NnkqwnPJlO5iWamgIxFH92Wwjmr8bK9LPSKIgWyY6KLzevhlgSyUfp2fXAFdML2Q=w609-h498-no)
 ***
 
-![](https://lh3.googleusercontent.com/pw/AMWts8DtDWt-XY6ibGzmQt6rTVZWikiNtfjbkNtftEdcpuGQ-rSJHY1I5omHyPaaCI8VLqFVvCNmSDt1hOi4hD1Xg3C7pQDp0QStgePF-T6vu8N21-DsArS78JjifaKHs6vNYViwE3nK2tZsjiRNJWkbQqdFjw=w928-h395-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/AMWts8AagGTUk83CBLZswlPe4cQ8gdyCyZOPVMvkBFxMgfQ-zcU80CsQfkdyywXhd5cDimpxakrdSu6VutyqtSv4NdKIbaoFz0FrjJryHFj-UYoNYqKnAqyGQU24qfrsoNKBust2lWi1PLClJ-Eifoiae0Yanw=w931-h431-no?authuser=0)
 
 Module uses the following custom content;
 
