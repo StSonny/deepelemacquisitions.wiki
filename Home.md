@@ -7,7 +7,7 @@
 
 ![](https://lh3.googleusercontent.com/pw/AMWts8AagGTUk83CBLZswlPe4cQ8gdyCyZOPVMvkBFxMgfQ-zcU80CsQfkdyywXhd5cDimpxakrdSu6VutyqtSv4NdKIbaoFz0FrjJryHFj-UYoNYqKnAqyGQU24qfrsoNKBust2lWi1PLClJ-Eifoiae0Yanw=w931-h431-no?authuser=0)
 
-Module uses the following custom content;
+Module custom content;
 
 [CEP (Community Expansion Pack)](https://neverwintervault.org/cep)
 
