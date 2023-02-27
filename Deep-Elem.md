@@ -26,7 +26,10 @@
 ***
 ### Deep Elem Acquisitions
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
+
+
 • (de_p00p00p00) Stables
+
 Deep Elem was once a prosperous city that enjoyed a thriving trade in goods and services. However, its fortunes took a turn for the worse when the kingdom was plunged into a period of war and instability. The city was left vulnerable to pillage and attack, and its people suffered greatly.
 
 It was during this dark time that a group of enterprising individuals banded together to form Deep Elem Acquisitions. Their mission was to salvage and recover lost goods that had been scattered throughout the city as a result of the conflict. They became known as the "Robin Hoods" of the island, returning lost items to those in need and redistributing wealth among the populace.
