@@ -12,12 +12,12 @@ Despite the dangers, the villagers of Big Creek continued to fish and sell their
 
 
 • (bc_p01p01p00)
-| ResRef | Name | Description |
+| ResRef | Name | | Description |
 | - | - |:-:|
-| bc_p01p01p00  | Big Creek | |
-| bc_p01p01n00  | Big Creek | Interior(s) |
-| bc_p01p01p10  | Big Creek | Tavern |
-| bc_p01p01p20  | Big Creek | Warehouse |
+| bc_p01p01p00  | Big Creek | | |
+| bc_p01p01n00  | Big Creek | Interior(s) | |
+| bc_p01p01p10  | Big Creek | Tavern | |
+| bc_p01p01p20  | Big Creek | Warehouse | |
 ***
 ### Mine
 | ResRef | Name | | Description |
