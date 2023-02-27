@@ -1,5 +1,3 @@
-• (bc_p01p01p00) Big Creek
-
 Big Creek was a small, isolated fishing village located on the coast of a remote and rugged island. The villagers had always relied on the sea for their livelihoods, but in recent years, the fishing had become increasingly scarce. With few options available, some of the villagers had turned to illegal means to make ends meet.
 
 It started with a few fishermen secretly selling their catches to outsiders at inflated prices. Soon, the word spread, and the village became a hub for a thriving black market trade in fish and seafood. Smugglers would arrive at night, bringing with them everything from rare species to illegally caught fish that had been banned for environmental reasons.
@@ -11,6 +9,9 @@ Over time, Big Creek became known as a dangerous and lawless place, ruled by a f
 Despite the dangers, the villagers of Big Creek continued to fish and sell their catches on the black market. For many, it was the only way to survive in an increasingly harsh and unforgiving world. And as long as there were buyers willing to pay top dollar for their fish, they knew that the black market trade would continue to thrive, no matter the risks involved.
 
 ![](https://lh3.googleusercontent.com/pw/AM-JKLX2_ot1XxI9awHWFcw3sYFFf6oDsuSOeM2VP91l_N4XGFqpGvFoSzzpluVC8CVpbIgqq_RQaN0DK6pyleKXzGMzO4WCjeH8OKeZYot0Ep5J4i2215qTdNhDvsYmcm8rFCUDK50oDhc9PO-0JN1GVT9m=w1559-h561-no)
+
+
+• (bc_p01p01p00) Big Creek
 | ResRef | Name | Description |
 | - | - |:-:|
 | bc_p01p01p00  | Big Creek | |
