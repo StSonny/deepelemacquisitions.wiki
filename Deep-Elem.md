@@ -26,6 +26,18 @@
 ***
 ### Deep Elem Acquisitions
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
+• (de_p00p00p00) Stables
+Deep Elem was once a prosperous city that enjoyed a thriving trade in goods and services. However, its fortunes took a turn for the worse when the kingdom was plunged into a period of war and instability. The city was left vulnerable to pillage and attack, and its people suffered greatly.
+
+It was during this dark time that a group of enterprising individuals banded together to form Deep Elem Acquisitions. Their mission was to salvage and recover lost goods that had been scattered throughout the city as a result of the conflict. They became known as the "Robin Hoods" of the island, returning lost items to those in need and redistributing wealth among the populace.
+
+The group soon gained a reputation for their honesty and integrity, and their success caught the attention of the ruling monarch. The king recognized the importance of having such a skilled and dedicated team working in the city, and he decided to provide them with a permanent base of operations.
+
+Thus, the Kings Stables of Deep Elem were born. Located just outside the city walls, the stables became the hub of all equestrian needs for the city. The skilled staff, with their expertise in horse breeding, training, and care, provided essential support to the king's army and the city's merchants and traders.
+
+But the stables were more than just a place for horses. Below the surface, in the secret underground chambers, Deep Elem Acquisitions continued their work. They used their knowledge of the city's nooks and crannies to locate and retrieve lost goods, ensuring that they were returned to their rightful owners.
+
+Today, the Kings Stables of Deep Elem stand as a testament to the resilience and resourcefulness of the city's people. They serve as a reminder that even in the darkest of times, there is hope and a way forward.
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02n00 | Deep Elem Acquisitions | |
