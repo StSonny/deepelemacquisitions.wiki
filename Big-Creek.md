@@ -11,12 +11,12 @@ Over time, Big Creek became known as a dangerous and lawless place, ruled by a f
 Despite the dangers, the villagers of Big Creek continued to fish and sell their catches on the black market. For many, it was the only way to survive in an increasingly harsh and unforgiving world. And as long as there were buyers willing to pay top dollar for their fish, they knew that the black market trade would continue to thrive, no matter the risks involved.
 
 ### Big Creek
-| ResRef | Name | | Description |
-| - | - | - |:-:|
-| bc_p01p01p00  | Big Creek | | |
-| bc_p01p01n00  | Big Creek | Interior(s) | |
-| bc_p01p01p10  | Big Creek | Tavern | |
-| bc_p01p01p20  | Big Creek | Warehouse | |
+| ResRef | | Description |
+| - | - |:-:|
+| bc_p01p01p00  | | |
+| bc_p01p01n00  | Interior(s) | |
+| bc_p01p01p10  | Tavern | |
+| bc_p01p01p20  | Warehouse | |
 ***
 ### Big Creek Mine
 | ResRef | Mine | Description |
