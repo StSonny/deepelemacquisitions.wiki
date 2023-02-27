@@ -2,7 +2,7 @@
 | - | - | - |:-:|
 | [Castle Ward](Castle-Ward) | [Dock Ward](Dock-Ward) | [Sea Ward](Sea-Ward) | [Trade Ward](Trade-Ward) |
 ***
-[[![](https://lh3.googleusercontent.com/pw/AM-JKLXLEXDThuhDajaPX7vw0t6WjGmSkNm4-1WvW9T4S0wh1758q4PhD88RmN8kRU0DjukWHQQ1Jcy-NFw-2xLZ3pUPT15iNCy26FpFhGH2eZzNDCeX8xlKatJ1h_SnHJ0jsE8rVSXuXdz7muBXJJvnufVc=w1559-h654-no)]]
+![](https://lh3.googleusercontent.com/pw/AM-JKLXLEXDThuhDajaPX7vw0t6WjGmSkNm4-1WvW9T4S0wh1758q4PhD88RmN8kRU0DjukWHQQ1Jcy-NFw-2xLZ3pUPT15iNCy26FpFhGH2eZzNDCeX8xlKatJ1h_SnHJ0jsE8rVSXuXdz7muBXJJvnufVc=w1559-h654-no)
 ***
 ### King's Rest Tavern (Start)
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUYVAtQ5DbsdRLKdxw0ojoTBdJrUKOH4wWwnzzqW1550b8mpPLPsBDoAGe_IUX4G_-THPMLC_aOZh3fdvpSJd5zHkp9ooEZK5YQt8SnnRQO7uVWMF0L7CxfcIc3_3Wb9owYN2zaAr1f16Lsz0EnmN6B=w583-h500-no)
