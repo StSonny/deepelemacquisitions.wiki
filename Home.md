@@ -9,7 +9,7 @@
 
 Module custom content;
 
-[CEP (Community Expansion Pack)](https://neverwintervault.org/cep)
+[CEP 3 (Community Expansion Pack)](https://neverwintervault.org/project/nwnee/hakpak/combined/cep-3-community-expansion-pack)
 
 [Water Village Tileset Update](https://neverwintervault.org/project/nwn1/hakpak/tileset/water-village-tileset-update)
 
