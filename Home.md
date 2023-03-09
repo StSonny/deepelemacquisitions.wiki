@@ -13,17 +13,8 @@ Module custom content;
 
 [Water Village Tileset Update](https://neverwintervault.org/project/nwn1/hakpak/tileset/water-village-tileset-update)
 
-[Neverwinter Nights facelift](https://neverwintervault.org/project/nwn1/hakpak/neverwinter-nights-facelift-haks) : 
-[biocity.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34824), 
-[biomines.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34903), 
-[biointerior.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=12784), 
-[bioforest.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=34297), 
-[biorural.7z](https://neverwintervault.org/sites/all/modules/pubdlcnt/pubdlcnt.php?fid=36098)
-
-
 * Genisys Guile CEP Community Base Module<br>
 * Neshke's Extendable Spawning System (NESS) v8.1.3<br>
 * Port Me NPC by Axe<br>
 * Killer Pub People by Axe<br>
 * Ivodon Persistent Inn System<br>
-* ORSv5.1 - Olander's Realistic Systems
