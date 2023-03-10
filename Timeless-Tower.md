@@ -44,3 +44,6 @@ The truth of the Timeless Tower remains a mystery to this day. But one thing is 
 | p09p04n02b | Timeless Tower Labyrinth Level 2 | |
 | p09p04n03b | Timeless Tower Labyrinth Level 3 | |
 | p09p04n04b | Timeless Tower Labyrinth Level 4 | |
+
+# Smoking Atoll
+
