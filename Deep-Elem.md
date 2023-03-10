@@ -45,7 +45,7 @@
 
 ![](https://lh3.googleusercontent.com/pw/AM-JKLXLEXDThuhDajaPX7vw0t6WjGmSkNm4-1WvW9T4S0wh1758q4PhD88RmN8kRU0DjukWHQQ1Jcy-NFw-2xLZ3pUPT15iNCy26FpFhGH2eZzNDCeX8xlKatJ1h_SnHJ0jsE8rVSXuXdz7muBXJJvnufVc=w1559-h654-no)
 ***
-### King's Rest Tavern (Start)
+# King's Rest Tavern (Start)
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUYVAtQ5DbsdRLKdxw0ojoTBdJrUKOH4wWwnzzqW1550b8mpPLPsBDoAGe_IUX4G_-THPMLC_aOZh3fdvpSJd5zHkp9ooEZK5YQt8SnnRQO7uVWMF0L7CxfcIc3_3Wb9owYN2zaAr1f16Lsz0EnmN6B=w583-h500-no)
 ***
 | ResRef | Name | Description |
@@ -54,7 +54,7 @@
 | p09p02n00  | Deep Elem, Kings Rest substructure | |
 | p09p02p00a | Kings Rest Tavern      | Start |
 ***
-### Colosseum
+# Colosseum
 ![](https://lh3.googleusercontent.com/pw/AM-JKLWqdoxyddTTs-lzfIAEi-K65ZNPPqKolZgJAitkBUmBp6u5J1oSzBU2vxptxdklbUHuF7FY2VmvitymUOCFTJdk7Q3t8XrMc-CeLIsSz1EgrIaCuyyjZu8i4uhvlAhFhyH2Kvwm2S_FfjXoCKmktRDz=w616-h545-no)
 ***
 | ResRef | Name | Description |
@@ -65,7 +65,7 @@
 | p12p02p00b | Colosseum Tavern | |
 | p12p02p00c | Colosseum Warehouse | |
 ***
-### Deep Elem Acquisitions
+# Deep Elem Acquisitions
 ![](https://lh3.googleusercontent.com/pw/AM-JKLUEofM6KS9ey_YI0sfF_hFWAI20yuRPIPTKsNdprb8kS4YRuX-Oj3jONtnIRiSqGU7InVXxdXQMFXGKDrMUqFRV8F_lmvdRFyqcL_6QkPoL79ic_aKEeLHvMsoh5LMYI72gdyzU7xdH11cGucCdJwKZ=w602-h587-no)
 
 
@@ -85,12 +85,12 @@ Today, the Kings Stables of Deep Elem stand as a testament to the resilience and
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02n00 | Deep Elem Acquisitions | |
-### Stables
+# Stables
 | ResRef | Name | Description |
 | - | - |:-:|
 | p08p02p00  | Deep Elem, Stables | |
 | p08p02p00a | Deep Elem,  Oubliette    | Jail/Dungeon |
-### Miscellaneous
+# Miscellaneous
 | ResRef | Name | Description |
 | - | - |:-:|
 | de_noaccess      | +- No Access                      | DM & Builders only |
