@@ -12,7 +12,7 @@ Despite the dangers, the villagers of Big Creek continued to fish and sell their
 
 ### Big Creek
 | | | 
-| - | - |:-:|
+| - |:-:|
 | bc_p01p01  | |
 | bc_p01p01a  | Interior(s) |
 | bc_p01p01b  | Tavern |
