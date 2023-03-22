@@ -21,3 +21,11 @@
 | p13p06n02  | City of the Dead West Catacombs Level2 | |
 | p13p06n03  | City of the Dead West Catacombs Level3 | |
 | p13p06n04  | City of the Dead West Catacombs Level4 | |
+
+### temp
+| | Description | | Description |
+| - | - | - |:-:|
+| bc_p04p01 | Farm | Mine(n01) | Level 1 |
+| bc_p04p01a | Interior(s) | Mine(n02) | Level 2 |
+| bc_p04p01b | House | Mine(n03) | Level 3 |
+| | | Mine(n04) | Level 4 |
