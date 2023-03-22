@@ -17,4 +17,3 @@ Module custom content;
 * Neshke's Extendable Spawning System (NESS) v8.1.3<br>
 * Port Me NPC by Axe<br>
 * Killer Pub People by Axe<br>
-* Ivodon Persistent Inn System<br>
