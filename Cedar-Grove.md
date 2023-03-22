@@ -25,8 +25,9 @@
 | p11p12n00  | Cox Mine | |
 ***
 ### Collins Farm
-| ResRef | Name | Description |
-| - | - |:-:|
-| p10p11p00  | Collins Farm | |
-| p10p11p00a | Collins Farm House | |
-| p10p11n00  | Collins Mine | |
+| | Description | | Description |
+| - | - | - |:-:|
+| bc_p04p01 | Farm | Mine(n01) | Level 1 |
+| bc_p04p01a | Interior(s) | Mine(n02) | Level 2 |
+| bc_p04p01b | House | Mine(n03) | Level 3 |
+| | | Mine(n04) | Level 4 |
