@@ -31,8 +31,9 @@
 | p27p08p00  | Baker Mine | |
 ***
 ### Boone's Farm
-| ResRef | Name | Description |
-| - | - |:-:|
-| p28p09p00  | Boone's Farm | |
-| p28p09p00a | Boone's Farm House | |
-| p28p09n00  | Boone's Mine | |
+| | Description | | Description |
+| - | - | - |:-:|
+| bc_p04p01 | Farm | Mine(n01) | Level 1 |
+| bc_p04p01a | Interior(s) | Mine(n02) | Level 2 |
+| bc_p04p01b | House | Mine(n03) | Level 3 |
+| | | Mine(n04) | Level 4 |
