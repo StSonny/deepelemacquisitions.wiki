@@ -26,12 +26,12 @@ Despite the dangers, the villagers of Big Creek continued to fish and sell their
 | bc_p01p01n03 | Level 3 |
 ***
 ### Baldwin Farm
-| | | | Mine | Description |
-| - | - | - | - |:-:|
-| bc_p04p01 | Farm | Mine(n01) | Level 1 | |
-| bc_p04p01a | Interior(s) | Mine(n02) | Level 2 | |
-| bc_p04p01b | House | Mine(n03) | Level 3 | |
-| | | Mine(n04) | Level 4 | |
+| | | | Description |
+| - | - | - |:-:|
+| bc_p04p01 | Farm | Mine(n01) | Level 1 |
+| bc_p04p01a | Interior(s) | Mine(n02) | Level 2 |
+| bc_p04p01b | House | Mine(n03) | Level 3 |
+| | | Mine(n04) | Level 4 |
 ***
 ### Bevins Farm
 | | | Description | | Mine | Description |
